@@ -1,0 +1,285 @@
+{
+  "comparison_policy": {
+    "same_train_csv_per_experiment": true,
+    "threshold_policy": "valid target_fpr=0.01, fixed on all eval sets",
+    "eval_sets": {
+      "test_realistic": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\test_phone_realistic_v3_grouped.csv",
+      "hard_negative_call": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\test\\hard_negative_eval.csv",
+      "future_holdout_normal": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\future_holdout\\future_holdout_call_normal_v1.csv"
+    }
+  },
+  "experiments": [
+    {
+      "name": "r5_ext_v1_noaug",
+      "train_file": "train_phone_v3_grouped_imbalance_r5_ext_v1_noaug.csv",
+      "models": {
+        "rf": {
+          "status": "ok",
+          "experiment": "r5_ext_v1_noaug",
+          "model_type": "rf",
+          "threshold_from_valid": 0.62,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_metrics_v3_imbalance_r5_r5_ext_v1_noaug.json",
+          "test_realistic": {
+            "accuracy": 0.8236301369863014,
+            "auc": 0.9342438232198566,
+            "fpr": 0.007684918347742555,
+            "tpr": 0.5766526019690577,
+            "threshold": 0.62,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.8956953642384106,
+            "auc": 0.9276534446764093,
+            "fpr": 0.010438413361169102,
+            "tpr": 0.536,
+            "threshold": 0.62,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 1,
+            "fpr_on_normals": 0.002,
+            "mean_phishing_prob": 0.02539589837595243,
+            "p95_phishing_prob": 0.14201324018084385,
+            "max_phishing_prob": 0.6299817755775968
+          }
+        },
+        "koelectra": {
+          "status": "ok",
+          "experiment": "r5_ext_v1_noaug",
+          "model_type": "koelectra",
+          "threshold_from_valid": 0.01,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(KE)\\call_metrics_v3_imbalance_r5_r5_ext_v1_noaug.json",
+          "test_realistic": {
+            "accuracy": 0.9920091324200914,
+            "auc": 0.9999202865361257,
+            "fpr": 0.0,
+            "tpr": 0.980309423347398,
+            "threshold": 0.01,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.9958609271523179,
+            "auc": 0.9998914405010438,
+            "fpr": 0.0,
+            "tpr": 0.98,
+            "threshold": 0.01,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 1,
+            "fpr_on_normals": 0.002,
+            "mean_phishing_prob": 9.294106712331995e-05,
+            "p95_phishing_prob": 8.571478974772617e-05,
+            "max_phishing_prob": 0.016963113099336624
+          }
+        }
+      }
+    },
+    {
+      "name": "r5_ext_v1_aug",
+      "train_file": "train_phone_v3_grouped_imbalance_r5_ext_v1_aug.csv",
+      "models": {
+        "rf": {
+          "status": "ok",
+          "experiment": "r5_ext_v1_aug",
+          "model_type": "rf",
+          "threshold_from_valid": 0.61,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_metrics_v3_imbalance_r5_r5_ext_v1_aug.json",
+          "test_realistic": {
+            "accuracy": 0.8327625570776256,
+            "auc": 0.9423975648212324,
+            "fpr": 0.008645533141210375,
+            "tpr": 0.60056258790436,
+            "threshold": 0.61,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.9031456953642384,
+            "auc": 0.9332150313152401,
+            "fpr": 0.013569937369519834,
+            "tpr": 0.584,
+            "threshold": 0.61,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 0,
+            "fpr_on_normals": 0.0,
+            "mean_phishing_prob": 0.02916630631041774,
+            "p95_phishing_prob": 0.14683333333333318,
+            "max_phishing_prob": 0.5716359816653932
+          }
+        },
+        "koelectra": {
+          "status": "ok",
+          "experiment": "r5_ext_v1_aug",
+          "model_type": "koelectra",
+          "threshold_from_valid": 0.01,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(KE)\\call_metrics_v3_imbalance_r5_r5_ext_v1_aug.json",
+          "test_realistic": {
+            "accuracy": 0.9937214611872146,
+            "auc": 0.9999229886874436,
+            "fpr": 0.0,
+            "tpr": 0.9845288326300985,
+            "threshold": 0.01,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.9991721854304636,
+            "auc": 1.0,
+            "fpr": 0.0,
+            "tpr": 0.996,
+            "threshold": 0.01,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 1,
+            "fpr_on_normals": 0.002,
+            "mean_phishing_prob": 0.00011886703578056768,
+            "p95_phishing_prob": 9.505403431830928e-05,
+            "max_phishing_prob": 0.030721744522452354
+          }
+        }
+      }
+    },
+    {
+      "name": "r10_ext_v1_noaug",
+      "train_file": "train_phone_v3_grouped_imbalance_r10_ext_v1_noaug.csv",
+      "models": {
+        "rf": {
+          "status": "ok",
+          "experiment": "r10_ext_v1_noaug",
+          "model_type": "rf",
+          "threshold_from_valid": 0.48000000000000004,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_metrics_v3_imbalance_r10_r10_ext_v1_noaug.json",
+          "test_realistic": {
+            "accuracy": 0.8310502283105022,
+            "auc": 0.9285963269657138,
+            "fpr": 0.008645533141210375,
+            "tpr": 0.5963431786216596,
+            "threshold": 0.48000000000000004,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.8948675496688742,
+            "auc": 0.9212025052192068,
+            "fpr": 0.010438413361169102,
+            "tpr": 0.532,
+            "threshold": 0.48000000000000004,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 2,
+            "fpr_on_normals": 0.004,
+            "mean_phishing_prob": 0.014462614440684213,
+            "p95_phishing_prob": 0.05349999999999985,
+            "max_phishing_prob": 0.6890555555555554
+          }
+        },
+        "koelectra": {
+          "status": "ok",
+          "experiment": "r10_ext_v1_noaug",
+          "model_type": "koelectra",
+          "threshold_from_valid": 0.01,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(KE)\\call_metrics_v3_imbalance_r10_r10_ext_v1_noaug.json",
+          "test_realistic": {
+            "accuracy": 0.990296803652968,
+            "auc": 0.9996284541938064,
+            "fpr": 0.0,
+            "tpr": 0.9760900140646976,
+            "threshold": 0.01,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.9933774834437086,
+            "auc": 0.9999665970772443,
+            "fpr": 0.0,
+            "tpr": 0.968,
+            "threshold": 0.01,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 1,
+            "fpr_on_normals": 0.002,
+            "mean_phishing_prob": 0.0020266633946448565,
+            "p95_phishing_prob": 0.00010528121492825449,
+            "max_phishing_prob": 0.9701051712036133
+          }
+        }
+      }
+    },
+    {
+      "name": "r10_ext_v1_aug",
+      "train_file": "train_phone_v3_grouped_imbalance_r10_ext_v1_aug.csv",
+      "models": {
+        "rf": {
+          "status": "ok",
+          "experiment": "r10_ext_v1_aug",
+          "model_type": "rf",
+          "threshold_from_valid": 0.48000000000000004,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_metrics_v3_imbalance_r10_r10_ext_v1_aug.json",
+          "test_realistic": {
+            "accuracy": 0.8287671232876712,
+            "auc": 0.9334547950350673,
+            "fpr": 0.008645533141210375,
+            "tpr": 0.5907172995780591,
+            "threshold": 0.48000000000000004,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.9048013245033113,
+            "auc": 0.9274300626304802,
+            "fpr": 0.011482254697286013,
+            "tpr": 0.584,
+            "threshold": 0.48000000000000004,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 3,
+            "fpr_on_normals": 0.006,
+            "mean_phishing_prob": 0.01934014193322182,
+            "p95_phishing_prob": 0.07666794434980125,
+            "max_phishing_prob": 0.73
+          }
+        },
+        "koelectra": {
+          "status": "ok",
+          "experiment": "r10_ext_v1_aug",
+          "model_type": "koelectra",
+          "threshold_from_valid": 0.01,
+          "metrics_path": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(KE)\\call_metrics_v3_imbalance_r10_r10_ext_v1_aug.json",
+          "test_realistic": {
+            "accuracy": 0.9931506849315068,
+            "auc": 0.999952712351939,
+            "fpr": 0.0,
+            "tpr": 0.9831223628691983,
+            "threshold": 0.01,
+            "rows": 1752
+          },
+          "hard_negative": {
+            "accuracy": 0.9966887417218543,
+            "auc": 0.9999791231732776,
+            "fpr": 0.0,
+            "tpr": 0.984,
+            "threshold": 0.01,
+            "rows": 1208
+          },
+          "future_holdout_normal": {
+            "rows": 500,
+            "false_positives": 0,
+            "fpr_on_normals": 0.0,
+            "mean_phishing_prob": 7.407353405142203e-05,
+            "p95_phishing_prob": 9.758536180015653e-05,
+            "max_phishing_prob": 0.0061799027025699615
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Model weights (manual deploy — see final/MODEL_EXPORT.md)
+**/*.safetensors
+**/*.pkl
+**/*.bin
+**/*.pt
+**/*.pth
+**/*.ckpt
+**/*.onnx
+**/*.zip
+**/checkpoints*/
+**/checkpoints_v3/
+
+# Large external pools (local only — keep datasets/_local_only/README.md)
+datasets/_local_only/*.csv
+**/external_phone_normal_pool*.csv
+**/external_phone_normal_candidates*.csv
+
+# Setup helper (optional)
+_setup_repo.py

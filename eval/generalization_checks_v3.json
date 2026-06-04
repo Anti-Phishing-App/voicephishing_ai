@@ -1,0 +1,76 @@
+[
+  {
+    "task": "sms",
+    "model_dir": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\sms(KE)\\sms_koelectra_model_v3",
+    "validation_1_near_duplicate_filter": {
+      "similarity_threshold": 0.9,
+      "total_rows": 537,
+      "rows_kept": 536,
+      "rows_removed": 1,
+      "removed_ratio": 0.00186219739292365,
+      "nearest_similarity_stats": {
+        "mean": 0.3128934661309463,
+        "p95": 0.48980747706693895,
+        "max": 0.9289143812807026
+      },
+      "baseline_metrics_on_v3_realistic": {
+        "rows": 537,
+        "accuracy": 1.0,
+        "auc": 1.0,
+        "fpr": 0.0
+      },
+      "filtered_metrics_on_v3_realistic": {
+        "rows": 536,
+        "accuracy": 1.0,
+        "auc": 1.0,
+        "fpr": 0.0
+      }
+    },
+    "validation_2_external_holdout": {
+      "external_file": "test_sms_realistic_v2.csv",
+      "metrics": {
+        "rows": 538,
+        "accuracy": 1.0,
+        "auc": 1.0,
+        "fpr": 0.0
+      }
+    }
+  },
+  {
+    "task": "call",
+    "model_dir": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(KE)\\call_koelectra_model_v3",
+    "validation_1_near_duplicate_filter": {
+      "similarity_threshold": 0.9,
+      "total_rows": 1752,
+      "rows_kept": 1737,
+      "rows_removed": 15,
+      "removed_ratio": 0.008561643835616438,
+      "nearest_similarity_stats": {
+        "mean": 0.33065772408400357,
+        "p95": 0.5798306314812227,
+        "max": 0.9969578983421321
+      },
+      "baseline_metrics_on_v3_realistic": {
+        "rows": 1752,
+        "accuracy": 0.9988584474885844,
+        "auc": 1.0,
+        "fpr": 0.0
+      },
+      "filtered_metrics_on_v3_realistic": {
+        "rows": 1737,
+        "accuracy": 0.9988485895221646,
+        "auc": 1.0,
+        "fpr": 0.0
+      }
+    },
+    "validation_2_external_holdout": {
+      "external_file": "test_phone_realistic_v2.csv",
+      "metrics": {
+        "rows": 1754,
+        "accuracy": 0.999429874572406,
+        "auc": 0.9999946084668636,
+        "fpr": 0.0
+      }
+    }
+  }
+]

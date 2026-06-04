@@ -1,0 +1,29 @@
+{
+  "dataset_rows": 1208,
+  "results": [
+    {
+      "name": "r5_ext_v1_noaug",
+      "threshold_from_valid_target_fpr": 0.01,
+      "hard_negative_fpr": 0.0,
+      "hard_negative_tpr": 0.98
+    },
+    {
+      "name": "r5_ext_v1_aug",
+      "threshold_from_valid_target_fpr": 0.01,
+      "hard_negative_fpr": 0.0,
+      "hard_negative_tpr": 0.996
+    },
+    {
+      "name": "r10_ext_v1_noaug",
+      "threshold_from_valid_target_fpr": 0.01,
+      "hard_negative_fpr": 0.0,
+      "hard_negative_tpr": 0.968
+    },
+    {
+      "name": "r10_ext_v1_aug",
+      "threshold_from_valid_target_fpr": 0.01,
+      "hard_negative_fpr": 0.0,
+      "hard_negative_tpr": 0.984
+    }
+  ]
+}

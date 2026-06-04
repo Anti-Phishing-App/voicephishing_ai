@@ -1,0 +1,109 @@
+{
+  "seed": 42,
+  "results": [
+    {
+      "task": "sms",
+      "outputs": {
+        "train_balanced": "train_sms_v3_grouped.csv",
+        "valid_realistic": "valid_sms_realistic_v3_grouped.csv",
+        "test_realistic": "test_sms_realistic_v3_grouped.csv",
+        "test_balanced": "test_sms_balanced_v3_grouped.csv"
+      },
+      "stats": {
+        "train_balanced": {
+          "rows": 3746,
+          "label_0": 1873,
+          "label_1": 1873,
+          "unique_source_ids": 2498,
+          "duplicates_by_text": 0
+        },
+        "valid_realistic": {
+          "rows": 536,
+          "label_0": 402,
+          "label_1": 134,
+          "unique_source_ids": 536,
+          "duplicates_by_text": 0
+        },
+        "test_realistic": {
+          "rows": 537,
+          "label_0": 402,
+          "label_1": 135,
+          "unique_source_ids": 537,
+          "duplicates_by_text": 0
+        },
+        "test_balanced": {
+          "rows": 270,
+          "label_0": 135,
+          "label_1": 135,
+          "unique_source_ids": 270,
+          "duplicates_by_text": 0
+        }
+      },
+      "overlap_checks": {
+        "text_train_valid": 0,
+        "text_train_test": 0,
+        "text_valid_test": 0,
+        "source_train_valid": 0,
+        "source_train_test": 0,
+        "source_valid_test": 0
+      },
+      "augmentation_mapping_quality": {
+        "aug_rows": 2674,
+        "avg_cosine_distance": 0.19801784641868383,
+        "max_cosine_distance": 0.6508754711434283
+      }
+    },
+    {
+      "task": "phone",
+      "outputs": {
+        "train_balanced": "train_phone_v3_grouped.csv",
+        "valid_realistic": "valid_phone_realistic_v3_grouped.csv",
+        "test_realistic": "test_phone_realistic_v3_grouped.csv",
+        "test_balanced": "test_phone_balanced_v3_grouped.csv"
+      },
+      "stats": {
+        "train_balanced": {
+          "rows": 9710,
+          "label_0": 4855,
+          "label_1": 4855,
+          "unique_source_ids": 8171,
+          "duplicates_by_text": 0
+        },
+        "valid_realistic": {
+          "rows": 1752,
+          "label_0": 1041,
+          "label_1": 711,
+          "unique_source_ids": 1752,
+          "duplicates_by_text": 0
+        },
+        "test_realistic": {
+          "rows": 1752,
+          "label_0": 1041,
+          "label_1": 711,
+          "unique_source_ids": 1752,
+          "duplicates_by_text": 0
+        },
+        "test_balanced": {
+          "rows": 1422,
+          "label_0": 711,
+          "label_1": 711,
+          "unique_source_ids": 1422,
+          "duplicates_by_text": 0
+        }
+      },
+      "overlap_checks": {
+        "text_train_valid": 0,
+        "text_train_test": 0,
+        "text_valid_test": 0,
+        "source_train_valid": 0,
+        "source_train_test": 0,
+        "source_valid_test": 0
+      },
+      "augmentation_mapping_quality": {
+        "aug_rows": 6950,
+        "avg_cosine_distance": 0.5641214226818528,
+        "max_cosine_distance": 0.8695557050637522
+      }
+    }
+  ]
+}

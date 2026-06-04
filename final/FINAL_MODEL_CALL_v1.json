@@ -1,0 +1,40 @@
+{
+  "task": "call",
+  "model_type": "koelectra",
+  "experiment_name": "r5_ext_v1_scale12000_aug",
+  "description": "CALL 최종 배포 후보 모델",
+  "train_csv": "datasets/train/r5_ext_v1_scale12000_aug/train_phone_v3_grouped_imbalance_r5_ext_v1_scale12000_aug.csv",
+  "train_rows": 12000,
+  "train_label_0": 10511,
+  "train_label_1": 1489,
+  "normal_to_phish_ratio": 7.059,
+  "llm_augmented_rows": 491,
+  "augmentation_ratio": 0.0409,
+  "metrics_json": "experiments/results/koelectra/r5_ext_v1_scale12000_aug/metrics.json",
+  "threshold_from_valid": 0.01,
+  "target_fpr_on_valid": 0.01,
+  "evaluation_summary": {
+    "test_realistic": {
+      "accuracy": 0.9954,
+      "tpr": 0.9887,
+      "fpr": 0.0
+    },
+    "hard_negative": {
+      "tpr": 1.0,
+      "fpr": 0.0,
+      "rows": 1208
+    },
+    "future_holdout_normal": {
+      "fpr_on_normals": 0.0,
+      "rows": 500
+    }
+  },
+  "selection_rationale": [
+    "train 12000, 정상:피싱 약 7:1 (1:1 대비 현실 분포)",
+    "LLM 피싱 증강 포함(4.09%), aug on이 noaug 대비 hard/holdout 우수",
+    "hard-negative + future_holdout 잠금 검증 통과",
+    "RF 동조건 대비 TPR 압도 우위"
+  ],
+  "comparison_report": "eval/comparisons/scale12000_vs_baseline_comparison_v1.json",
+  "weights_note": "Git 미포함 — final/MODEL_EXPORT.md 참고"
+}

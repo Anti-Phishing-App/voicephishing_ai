@@ -1,0 +1,51 @@
+{
+  "seed": 42,
+  "sim_threshold": 0.9,
+  "max_append_normal": 2000,
+  "external_raw_rows": 763957,
+  "external_after_eval_exact_near_filter": 763900,
+  "outputs": {
+    "r5_ext_v1_noaug": {
+      "file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r5_ext_v1_noaug.csv",
+      "rows": 7826,
+      "label_0": 6855,
+      "label_1": 971,
+      "normal_to_phish": 7.059732234809474,
+      "aug_true": 0,
+      "aug_ratio": 0.0
+    },
+    "r5_ext_v1_aug": {
+      "file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r5_ext_v1_aug.csv",
+      "rows": 7826,
+      "label_0": 6855,
+      "label_1": 971,
+      "normal_to_phish": 7.059732234809474,
+      "aug_true": 320,
+      "aug_ratio": 0.04088934321492461
+    },
+    "r5_append_shared": {
+      "append_rows": 2000
+    },
+    "r10_ext_v1_noaug": {
+      "file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r10_ext_v1_noaug.csv",
+      "rows": 7340,
+      "label_0": 6855,
+      "label_1": 485,
+      "normal_to_phish": 14.1340206185567,
+      "aug_true": 0,
+      "aug_ratio": 0.0
+    },
+    "r10_ext_v1_aug": {
+      "file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r10_ext_v1_aug.csv",
+      "rows": 7340,
+      "label_0": 6855,
+      "label_1": 485,
+      "normal_to_phish": 14.1340206185567,
+      "aug_true": 164,
+      "aug_ratio": 0.0223433242506812
+    },
+    "r10_append_shared": {
+      "append_rows": 2000
+    }
+  }
+}

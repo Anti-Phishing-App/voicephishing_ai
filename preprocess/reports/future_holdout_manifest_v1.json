@@ -1,0 +1,37 @@
+{
+  "version": "v1",
+  "locked_at_utc": "2026-06-01T04:58:31.321619+00:00",
+  "seed": 42,
+  "sim_threshold": 0.9,
+  "target_sample_n": 500,
+  "actual_sample_n": 500,
+  "candidates_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\external_phone_normal_candidates_noevaloverlap_v1.csv",
+  "output_csv": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\future_holdout\\future_holdout_call_normal_v1.csv",
+  "counts": {
+    "candidates_initial": 763900,
+    "exact_overlap_removed": 5980,
+    "near_overlap_removed": 15790,
+    "eligible_after_filters": 742130
+  },
+  "forbidden_sources": {
+    "files": {
+      "train_phone_v3_grouped_imbalance_r5_ext_v1.csv": 7826,
+      "train_phone_v3_grouped_imbalance_r5_ext_v1_noaug.csv": 7826,
+      "train_phone_v3_grouped_imbalance_r5_ext_v1_aug.csv": 7826,
+      "train_phone_v3_grouped_imbalance_r10_ext_v1_noaug.csv": 7340,
+      "train_phone_v3_grouped_imbalance_r10_ext_v1_aug.csv": 7340,
+      "valid_phone_realistic_v3_grouped.csv": 1752,
+      "test_phone_realistic_v3_grouped.csv": 1752,
+      "test_phone_balanced_v3_grouped.csv": 1422,
+      "test_phone_realistic_v2.csv": 1754,
+      "test_phone.csv": 1900,
+      "hard_negative_eval_call": 1208
+    },
+    "forbidden_unique": 16996
+  },
+  "policy_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\future_holdout\\future_holdout_policy_v1.md",
+  "notes": [
+    "normal-only holdout; FPR is the primary metric",
+    "do not use for training or threshold tuning"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "task": "call",
+  "metrics": {
+    "test_realistic_accuracy": 0.9103881278538812,
+    "test_balanced_accuracy": 0.909985935302391,
+    "test_realistic_roc_auc": 0.9622995848144501
+  },
+  "artifacts": {
+    "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3.pkl",
+    "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3.pkl",
+    "plot_image": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_performance_v3.png"
+  },
+  "reports": {
+    "test_realistic_classification_report": "              precision    recall  f1-score   support\n\n           0     0.9300    0.9183    0.9241      1041\n           1     0.8826    0.8987    0.8906       711\n\n    accuracy                         0.9104      1752\n   macro avg     0.9063    0.9085    0.9074      1752\nweighted avg     0.9107    0.9104    0.9105      1752\n",
+    "test_balanced_classification_report": "              precision    recall  f1-score   support\n\n           0     0.9010    0.9212    0.9110       711\n           1     0.9194    0.8987    0.9090       711\n\n    accuracy                         0.9100      1422\n   macro avg     0.9102    0.9100    0.9100      1422\nweighted avg     0.9102    0.9100    0.9100      1422\n"
+  }
+}

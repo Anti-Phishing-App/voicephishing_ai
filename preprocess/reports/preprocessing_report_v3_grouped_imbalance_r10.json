@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "normal_to_phish_ratio": 10,
+  "results": [
+    {
+      "task": "sms",
+      "train_file": "train_sms_v3_grouped_imbalance_r10.csv",
+      "train_stats": {
+        "rows": 2063,
+        "label_0": 1876,
+        "label_1": 187,
+        "normal_to_phish": 10.032085561497325
+      },
+      "valid_stats": {
+        "rows": 536,
+        "label_0": 402,
+        "label_1": 134,
+        "normal_to_phish": 3.0
+      },
+      "test_stats": {
+        "rows": 537,
+        "label_0": 402,
+        "label_1": 135,
+        "normal_to_phish": 2.977777777777778
+      }
+    },
+    {
+      "task": "phone",
+      "train_file": "train_phone_v3_grouped_imbalance_r10.csv",
+      "train_stats": {
+        "rows": 5340,
+        "label_0": 4855,
+        "label_1": 485,
+        "normal_to_phish": 10.010309278350515
+      },
+      "valid_stats": {
+        "rows": 1752,
+        "label_0": 1041,
+        "label_1": 711,
+        "normal_to_phish": 1.4641350210970465
+      },
+      "test_stats": {
+        "rows": 1752,
+        "label_0": 1041,
+        "label_1": 711,
+        "normal_to_phish": 1.4641350210970465
+      }
+    }
+  ]
+}

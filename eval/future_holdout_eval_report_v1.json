@@ -1,0 +1,45 @@
+{
+  "holdout_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\future_holdout\\future_holdout_call_normal_v1.csv",
+  "rows": 500,
+  "label_scope": "normal_only_label_0",
+  "primary_metric": "fpr_on_normals",
+  "threshold_policy": "fixed_from_valid_target_fpr_0_01_no_retuning_on_holdout",
+  "results": [
+    {
+      "name": "r5_ext_v1_noaug",
+      "threshold_from_valid": 0.01,
+      "false_positives": 1,
+      "fpr_on_normals": 0.002,
+      "mean_phishing_prob": 9.294106712331995e-05,
+      "p95_phishing_prob": 8.571478974772617e-05,
+      "max_phishing_prob": 0.016963113099336624
+    },
+    {
+      "name": "r5_ext_v1_aug",
+      "threshold_from_valid": 0.01,
+      "false_positives": 1,
+      "fpr_on_normals": 0.002,
+      "mean_phishing_prob": 0.00011886703578056768,
+      "p95_phishing_prob": 9.505403431830928e-05,
+      "max_phishing_prob": 0.030721744522452354
+    },
+    {
+      "name": "r10_ext_v1_noaug",
+      "threshold_from_valid": 0.01,
+      "false_positives": 1,
+      "fpr_on_normals": 0.002,
+      "mean_phishing_prob": 0.0020266633946448565,
+      "p95_phishing_prob": 0.00010528121492825449,
+      "max_phishing_prob": 0.9701051712036133
+    },
+    {
+      "name": "r10_ext_v1_aug",
+      "threshold_from_valid": 0.01,
+      "false_positives": 0,
+      "fpr_on_normals": 0.0,
+      "mean_phishing_prob": 7.407353405142203e-05,
+      "p95_phishing_prob": 9.758536180015653e-05,
+      "max_phishing_prob": 0.0061799027025699615
+    }
+  ]
+}

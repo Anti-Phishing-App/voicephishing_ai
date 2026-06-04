@@ -1,0 +1,18 @@
+{
+  "external_root": "C:\\Users\\sally\\Downloads\\022.민원(콜센터) 질의-응답 데이터\\01.데이터\\1.Training",
+  "external_json_files": 16,
+  "raw_rows_before_dedup": 1128319,
+  "rows_after_text_dedup": 763957,
+  "eval_rows_unique": 5016,
+  "exact_overlap_removed": 0,
+  "near_overlap_removed_similarity_ge_0_9": 57,
+  "rows_after_eval_filter": 763900,
+  "rows_after_train_exact_filter": 763900,
+  "appended_to_r5_train": 2000,
+  "merged_train_rows": 7826,
+  "output_files": {
+    "external_pool": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\external_phone_normal_pool_v1.csv",
+    "filtered_candidates": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\external_phone_normal_candidates_noevaloverlap_v1.csv",
+    "merged_train_draft": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r5_ext_v1.csv"
+  }
+}

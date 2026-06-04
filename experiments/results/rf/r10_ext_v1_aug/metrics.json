@@ -1,0 +1,33 @@
+{
+  "model_type": "random_forest",
+  "task": "call",
+  "experiment": "r10_ext_v1_aug",
+  "train_file": "train_phone_v3_grouped_imbalance_r10_ext_v1_aug.csv",
+  "ratio": 10,
+  "target_fpr_on_valid": 0.01,
+  "chosen_threshold": {
+    "threshold": 0.48000000000000004,
+    "fpr": 0.009606147934678195,
+    "tpr": 0.5724331926863573
+  },
+  "valid_metrics_tuned_threshold": {
+    "accuracy": 0.8207762557077626,
+    "auc": 0.9255746462546156,
+    "fpr": 0.009606147934678195,
+    "tpr": 0.5724331926863573,
+    "threshold": 0.48000000000000004,
+    "rows": 1752
+  },
+  "test_metrics_tuned_threshold": {
+    "accuracy": 0.8287671232876712,
+    "auc": 0.9334547950350673,
+    "fpr": 0.008645533141210375,
+    "tpr": 0.5907172995780591,
+    "threshold": 0.48000000000000004,
+    "rows": 1752
+  },
+  "artifacts": {
+    "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3_imbalance_r10_r10_ext_v1_aug.pkl",
+    "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3_imbalance_r10_r10_ext_v1_aug.pkl"
+  }
+}

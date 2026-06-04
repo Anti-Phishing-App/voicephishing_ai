@@ -1,0 +1,33 @@
+{
+  "model_type": "random_forest",
+  "task": "call",
+  "experiment": "r5_ext_v1_scale12000_aug",
+  "train_file": "train_phone_v3_grouped_imbalance_r5_ext_v1_scale12000_aug.csv",
+  "ratio": 5,
+  "target_fpr_on_valid": 0.01,
+  "chosen_threshold": {
+    "threshold": 0.6900000000000001,
+    "fpr": 0.009606147934678195,
+    "tpr": 0.5372714486638537
+  },
+  "valid_metrics_tuned_threshold": {
+    "accuracy": 0.8065068493150684,
+    "auc": 0.9321327675028473,
+    "fpr": 0.009606147934678195,
+    "tpr": 0.5372714486638537,
+    "threshold": 0.6900000000000001,
+    "rows": 1752
+  },
+  "test_metrics_tuned_threshold": {
+    "accuracy": 0.8207762557077626,
+    "auc": 0.9429238087903685,
+    "fpr": 0.007684918347742555,
+    "tpr": 0.569620253164557,
+    "threshold": 0.6900000000000001,
+    "rows": 1752
+  },
+  "artifacts": {
+    "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3_imbalance_r5_r5_ext_v1_scale12000_aug.pkl",
+    "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3_imbalance_r5_r5_ext_v1_scale12000_aug.pkl"
+  }
+}

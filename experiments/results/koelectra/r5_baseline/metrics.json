@@ -1,0 +1,32 @@
+{
+  "task": "call",
+  "train_file": "train_phone_v3_grouped_imbalance_r5.csv",
+  "ratio": 5,
+  "target_fpr_on_valid": 0.01,
+  "chosen_threshold": {
+    "threshold": 0.98,
+    "fpr": 0.0,
+    "tpr": 0.9929676511954993
+  },
+  "valid_metrics_tuned_threshold": {
+    "accuracy": 0.9971461187214612,
+    "auc": 0.9998459773748871,
+    "fpr": 0.0,
+    "threshold": 0.98
+  },
+  "test_metrics_default_threshold_0_5": {
+    "accuracy": 0.9937214611872146,
+    "auc": 0.9999689252598457,
+    "fpr": 0.0,
+    "threshold": 0.5
+  },
+  "test_metrics_tuned_threshold": {
+    "accuracy": 0.9931506849315068,
+    "auc": 0.9999689252598457,
+    "fpr": 0.0,
+    "threshold": 0.98
+  },
+  "artifacts": {
+    "model_dir": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(KE)\\call_koelectra_model_v3_imbalance_r5"
+  }
+}

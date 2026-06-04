@@ -1,0 +1,134 @@
+[
+  {
+    "model_type": "random_forest",
+    "task": "call",
+    "experiment": "r5_ext_v1_noaug",
+    "train_file": "train_phone_v3_grouped_imbalance_r5_ext_v1_noaug.csv",
+    "ratio": 5,
+    "target_fpr_on_valid": 0.01,
+    "chosen_threshold": {
+      "threshold": 0.62,
+      "fpr": 0.007684918347742555,
+      "tpr": 0.5513361462728551
+    },
+    "valid_metrics_tuned_threshold": {
+      "accuracy": 0.8133561643835616,
+      "auc": 0.9302432881938956,
+      "fpr": 0.007684918347742555,
+      "tpr": 0.5513361462728551,
+      "threshold": 0.62,
+      "rows": 1752
+    },
+    "test_metrics_tuned_threshold": {
+      "accuracy": 0.8236301369863014,
+      "auc": 0.9342438232198566,
+      "fpr": 0.007684918347742555,
+      "tpr": 0.5766526019690577,
+      "threshold": 0.62,
+      "rows": 1752
+    },
+    "artifacts": {
+      "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3_imbalance_r5_r5_ext_v1_noaug.pkl",
+      "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3_imbalance_r5_r5_ext_v1_noaug.pkl"
+    }
+  },
+  {
+    "model_type": "random_forest",
+    "task": "call",
+    "experiment": "r5_ext_v1_aug",
+    "train_file": "train_phone_v3_grouped_imbalance_r5_ext_v1_aug.csv",
+    "ratio": 5,
+    "target_fpr_on_valid": 0.01,
+    "chosen_threshold": {
+      "threshold": 0.61,
+      "fpr": 0.009606147934678195,
+      "tpr": 0.5738396624472574
+    },
+    "valid_metrics_tuned_threshold": {
+      "accuracy": 0.8213470319634704,
+      "auc": 0.9338864637080813,
+      "fpr": 0.009606147934678195,
+      "tpr": 0.5738396624472574,
+      "threshold": 0.61,
+      "rows": 1752
+    },
+    "test_metrics_tuned_threshold": {
+      "accuracy": 0.8327625570776256,
+      "auc": 0.9423975648212324,
+      "fpr": 0.008645533141210375,
+      "tpr": 0.60056258790436,
+      "threshold": 0.61,
+      "rows": 1752
+    },
+    "artifacts": {
+      "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3_imbalance_r5_r5_ext_v1_aug.pkl",
+      "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3_imbalance_r5_r5_ext_v1_aug.pkl"
+    }
+  },
+  {
+    "model_type": "random_forest",
+    "task": "call",
+    "experiment": "r10_ext_v1_noaug",
+    "train_file": "train_phone_v3_grouped_imbalance_r10_ext_v1_noaug.csv",
+    "ratio": 10,
+    "target_fpr_on_valid": 0.01,
+    "chosen_threshold": {
+      "threshold": 0.48000000000000004,
+      "fpr": 0.009606147934678195,
+      "tpr": 0.5583684950773559
+    },
+    "valid_metrics_tuned_threshold": {
+      "accuracy": 0.815068493150685,
+      "auc": 0.9265717400908733,
+      "fpr": 0.009606147934678195,
+      "tpr": 0.5583684950773559,
+      "threshold": 0.48000000000000004,
+      "rows": 1752
+    },
+    "test_metrics_tuned_threshold": {
+      "accuracy": 0.8310502283105022,
+      "auc": 0.9285963269657138,
+      "fpr": 0.008645533141210375,
+      "tpr": 0.5963431786216596,
+      "threshold": 0.48000000000000004,
+      "rows": 1752
+    },
+    "artifacts": {
+      "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3_imbalance_r10_r10_ext_v1_noaug.pkl",
+      "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3_imbalance_r10_r10_ext_v1_noaug.pkl"
+    }
+  },
+  {
+    "model_type": "random_forest",
+    "task": "call",
+    "experiment": "r10_ext_v1_aug",
+    "train_file": "train_phone_v3_grouped_imbalance_r10_ext_v1_aug.csv",
+    "ratio": 10,
+    "target_fpr_on_valid": 0.01,
+    "chosen_threshold": {
+      "threshold": 0.48000000000000004,
+      "fpr": 0.009606147934678195,
+      "tpr": 0.5724331926863573
+    },
+    "valid_metrics_tuned_threshold": {
+      "accuracy": 0.8207762557077626,
+      "auc": 0.9255746462546156,
+      "fpr": 0.009606147934678195,
+      "tpr": 0.5724331926863573,
+      "threshold": 0.48000000000000004,
+      "rows": 1752
+    },
+    "test_metrics_tuned_threshold": {
+      "accuracy": 0.8287671232876712,
+      "auc": 0.9334547950350673,
+      "fpr": 0.008645533141210375,
+      "tpr": 0.5907172995780591,
+      "threshold": 0.48000000000000004,
+      "rows": 1752
+    },
+    "artifacts": {
+      "model_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_model_v3_imbalance_r10_r10_ext_v1_aug.pkl",
+      "vectorizer_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\call(RF)\\call_rf_vectorizer_v3_imbalance_r10_r10_ext_v1_aug.pkl"
+    }
+  }
+]

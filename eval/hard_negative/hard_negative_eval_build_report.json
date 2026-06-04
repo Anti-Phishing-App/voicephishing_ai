@@ -1,0 +1,45 @@
+{
+  "output_csv": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\model\\test\\hard_negative_eval.csv",
+  "rows_total": 1845,
+  "sms_rows": 637,
+  "call_rows": 1208,
+  "sms_hard_negative": 487,
+  "call_hard_negative": 958,
+  "similarity_threshold": 0.9,
+  "tasks": [
+    {
+      "task": "sms",
+      "train_file": "train_sms_v3_grouped.csv",
+      "candidate_files": [
+        "valid_sms_realistic_v3_grouped.csv",
+        "test_sms_realistic_v3_grouped.csv",
+        "test_sms_realistic_v2.csv",
+        "test_sms.csv"
+      ],
+      "candidate_total": 1258,
+      "removed_by_similarity_to_train": 122,
+      "remaining_after_similarity_filter": 1136,
+      "hard_negative_target": 500,
+      "hard_negative_selected": 487,
+      "control_positive_target": 150,
+      "control_positive_selected": 150
+    },
+    {
+      "task": "call",
+      "train_file": "train_phone_v3_grouped.csv",
+      "candidate_files": [
+        "valid_phone_realistic_v3_grouped.csv",
+        "test_phone_realistic_v3_grouped.csv",
+        "test_phone_realistic_v2.csv",
+        "test_phone.csv"
+      ],
+      "candidate_total": 5088,
+      "removed_by_similarity_to_train": 817,
+      "remaining_after_similarity_filter": 4271,
+      "hard_negative_target": 1000,
+      "hard_negative_selected": 958,
+      "control_positive_target": 250,
+      "control_positive_selected": 250
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+﻿text,label,task,split,source_id,source_dataset,locked_version,domain,category,source_field
+확인해 주셔서 감사합니다. 고객님 오월 칠일 날 주문하신 거 한스콜렉션 자카드 카페트 맞으세요?,0,call,future_holdout,future_holdout_call_v1_000000,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+네. 우선 상품 어떤 것 때문에 그러실까요?,0,call,future_holdout,future_holdout_call_v1_000001,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+대출 OOOO만원 입니다.,0,call,future_holdout,future_holdout_call_v1_000002,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객답변
+네. 소중한 정보 확인 감사합니다. 어떤 상품 주문하셨습니까?,0,call,future_holdout,future_holdout_call_v1_000003,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+예 자동으로 한 거 천원 할인해주세요.,0,call,future_holdout,future_holdout_call_v1_000004,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+배송지 확인하겠습니다. 부산시 연제구 ㅇㅇㅇ로 ㅇㅇㅇ길 이하 주소가 어떻게 되십니까?,0,call,future_holdout,future_holdout_call_v1_000005,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+아토피가 심해서 병원을 다녀왔는데 보험금 청구 가능할까요?,0,call,future_holdout,future_holdout_call_v1_000006,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+이게 발송 완료가 되셔야 추가 검사 의뢰 신청이 가능하세요.,0,call,future_holdout,future_holdout_call_v1_000007,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+고객님 발급 받으신 공인인증서가 있으십니까?,0,call,future_holdout,future_holdout_call_v1_000008,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+부부를 합친 기준으로 무주택자 또는 1주택자면 신청이 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000009,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+어떤 식으로 오류 메시지가 뜨시는지는 못 들으셨나요?,0,call,future_holdout,future_holdout_call_v1_000010,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+ㅇ ㅇㅇㅇㅇ ㅇㅇ ㅇㅇ ㅇㅇㅇ호로 오세요.,0,call,future_holdout,future_holdout_call_v1_000011,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객답변
+네 확인해 주셔서 감사합니다 카드 유효 기간 말씀 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000012,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 그냥 그거 해 주세요.,0,call,future_holdout,future_holdout_call_v1_000013,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+예 소중한 정보 확인 감사합니다. 어떤 부분 안내 드릴까요?,0,call,future_holdout,future_holdout_call_v1_000014,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+고객님께서 서비스 신청 시 선택하시게 되는 소정의 선물을 가지고 컨설턴트가 직접 찾아뵙니다.,0,call,future_holdout,future_holdout_call_v1_000015,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+질겨서 먹을 수가 없어요. 살이 붙어 있는 부분이 조금 밖에 없어서 먹고 싶지도 않는다고요.,0,call,future_holdout,future_holdout_call_v1_000016,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+네. 제가 문의해서 꼭 고객님께 다시 연락을 드리도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000017,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+네 빨리 연락해보고 다시 연락 드리겠습니다. 추가로 문의 하실 사항 있으신가요?,0,call,future_holdout,future_holdout_call_v1_000018,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+카드를 해지하거나 일시정지 시키실 수 있으세요,0,call,future_holdout,future_holdout_call_v1_000019,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+특약이 있으면 제가 보상받을수 있는거군요,0,call,future_holdout,future_holdout_call_v1_000020,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+교환 반품 배송 완료일 제외 칠일 이내에 연락 주셔야 하며 제품 하자 외에 개봉 및 섭취 시 기간 경과 시 교환 반품 불가한 점 양해 부탁 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000021,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+고객님. 오늘 무통장 입금 결제 가능하십니까?,0,call,future_holdout,future_holdout_call_v1_000022,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 고객님 일시불로 결제하시면서 모바일로 했을 때 화요일로 국민카드는 개인신용카드로 결제하셨을 때 금액입니다.,0,call,future_holdout,future_holdout_call_v1_000023,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+보험회사에서는 그럴 수도 있겠지요?,0,call,future_holdout,future_holdout_call_v1_000024,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+전수 감시로 신청을 하신다는 말씀이세요?,0,call,future_holdout,future_holdout_call_v1_000025,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+그 홈페이지에 상품 주문 다음에 반품이라는 버튼이 없네요.,0,call,future_holdout,future_holdout_call_v1_000026,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객질문(요청)
+예. 안타깝지만 그러면 몇가지 사항 확인한 후에 반품으로 접수도와 드리겠습니다. 이 상품 지금 받아 보셨을 텐데요. 혹시 택을 제거하셨다거나 외부 착용 이런 부분은 없으시죠?,0,call,future_holdout,future_holdout_call_v1_000027,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+하긴 요즘 인터넷뱅킹이 편하게 되있네요.,0,call,future_holdout,future_holdout_call_v1_000028,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객답변
+하나 OO뱅킹 앱으로 받으시면 됩니다.,0,call,future_holdout,future_holdout_call_v1_000029,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+네 주문 되었습니다 ㅇㅇ쇼핑 ㅇㅇㅇ이었습니다.,0,call,future_holdout,future_holdout_call_v1_000030,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+임금감소보전금과 간접노무비를 얼마인가요?,0,call,future_holdout,future_holdout_call_v1_000031,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+내가 자동 주문할라 그러는데 주소가 변경이 됐어요.,0,call,future_holdout,future_holdout_call_v1_000032,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+삼일 내에 입금을 하시면 됩니다.,0,call,future_holdout,future_holdout_call_v1_000033,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+농협 입금 계좌와 금액 문자로 발송해 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000034,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+아니요. 남성용 이요.,0,call,future_holdout,future_holdout_call_v1_000035,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객답변
+직접 은행에 방문하셔야합니다,0,call,future_holdout,future_holdout_call_v1_000036,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+"네 확인해 주셔서 감사합니다. 회수도 동일한 곳에서 진행해 드리겠습니다. 상품 받은 그대로 포장해 두시면 택배 기사가 주말 공휴일 제외한 오일 이내에 방문하여 수거할 예정이며 배송 또한 일요일, 공휴일 제외 평균 삼에서 오일 소요될 예정입니다.",0,call,future_holdout,future_holdout_call_v1_000037,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+그런데 신고를 받고 역학 조사를 넣었거든요.,0,call,future_holdout,future_holdout_call_v1_000038,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+우리비씨로 되어 있습니다.,0,call,future_holdout,future_holdout_call_v1_000039,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+네. 경기도 용인시 기흥구,0,call,future_holdout,future_holdout_call_v1_000040,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객답변
+네 요양기관 번호가 ㅇㅇㅇㅇ ㅇㅇㅇㅇ번이고 ㅇㅇ의원입니다.,0,call,future_holdout,future_holdout_call_v1_000041,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객답변
+어떤 곳들이 있는지 알 수 있나요?,0,call,future_holdout,future_holdout_call_v1_000042,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+계좌가 OO은행 맞나요?,0,call,future_holdout,future_holdout_call_v1_000043,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+확인 감사합니다. ㅇㅇㅇ고객님 반갑습니다. 주문 내역 확인해 보겠습니다.,0,call,future_holdout,future_holdout_call_v1_000044,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+익숙하지 않아서 자세히 천천히 안내좀 부탁해요,0,call,future_holdout,future_holdout_call_v1_000045,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+고객님께서 오전에 전화주신 내역 확인해 보겠습니다. 잠시만 기다려주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000046,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+그거 보여주시는건데요.,0,call,future_holdout,future_holdout_call_v1_000047,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사답변
+중국에서 시작된거 맞나요?,0,call,future_holdout,future_holdout_call_v1_000048,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+"비자발급,인터뷰까지는 유지하셔야 하는걸로 압니다",0,call,future_holdout,future_holdout_call_v1_000049,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+그럼 내일이라도 넣어놓으면 되는거지요?,0,call,future_holdout,future_holdout_call_v1_000050,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+해당 주택 쥐득 당시 기준시가 5억원이하의 주택이여야 합니다.,0,call,future_holdout,future_holdout_call_v1_000051,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+본인 카드가 아닙니까?,0,call,future_holdout,future_holdout_call_v1_000052,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+ㅇㅇㅇㅇ 시스템에 고혈압 당뇨병 등록을 했었거든요.,0,call,future_holdout,future_holdout_call_v1_000053,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,고객질문(요청)
+"전산상 수납처리가 완료되지 않아 보험계약 상태가 ""정상""이 아닌 경우입니다.",0,call,future_holdout,future_holdout_call_v1_000054,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+네. 소중한 정보 확인 감사합니다. 쎈스톰 알파 청소기 팔만 구천팔백원 상품 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000055,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+"네, 맞습니다. 고객님 어떤 사이즈로 주문 도와 드릴까요?",0,call,future_holdout,future_holdout_call_v1_000056,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+전화로 잔고확인 문의해도 되나요?,0,call,future_holdout,future_holdout_call_v1_000057,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+1인당 한도 말씀이세요?,0,call,future_holdout,future_holdout_call_v1_000058,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+"네, 말씀해 주신 주소가 서울 서초구 ㅇㅇㅇ 맞습니까?",0,call,future_holdout,future_holdout_call_v1_000059,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+ㅇㅇ쇼핑 전 상담 예약 남겨주셔서 연락드렸습니다.,0,call,future_holdout,future_holdout_call_v1_000060,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+확인 감사합니다. 주소 등록하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000061,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+혹시 어디로 하면 되나요?,0,call,future_holdout,future_holdout_call_v1_000062,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+네 그러십니까? 더 문의할 사항 없습니까?,0,call,future_holdout,future_holdout_call_v1_000063,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+소중한 정보 확인 감사합니다. 그리고 이벤트 상품 서비스 광고를 문자로 안내드려도 되겠습니까?,0,call,future_holdout,future_holdout_call_v1_000064,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+아니 이거를 제가 공무원이 아니라 공무직인데 지금 받으려고 그랬더니 그쪽에서 이 기관에서 받으라고 했거든요?,0,call,future_holdout,future_holdout_call_v1_000065,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객질문(요청)
+창구로 가야하나요?,0,call,future_holdout,future_holdout_call_v1_000066,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+교환이나 반품은 배송 다음날부터 칠일 이내 연락 주셔야 되며 식품의 경우 제품 하자 외에 단순 변심으로 인한 교환 또는 반품이 어려운 점 양해 부탁 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000067,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+안녕하세요. 제가 자가 격리를 하고 있는 사람인데요.,0,call,future_holdout,future_holdout_call_v1_000068,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+"네, 동의합니다. 근데 주민번호도 얘기해야 하나요?",0,call,future_holdout,future_holdout_call_v1_000069,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+지금 방송하는 거 주문할라고 합니다.,0,call,future_holdout,future_holdout_call_v1_000070,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+저희 쪽에 등록하시면 고객님 향후에 주문해 주실때 카드 번호 열 여섯 자리 다 말씀해 주시는 게 아니라 카드 번호 끝 네 자리만 말씀해 주시면 간편하게 결제 진행 도와드릴 수가 있는 부분이라서 등록을 하실 건지 여쭤봅니다.,0,call,future_holdout,future_holdout_call_v1_000071,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+사용하고 계신 교통카드 없으신가요?,0,call,future_holdout,future_holdout_call_v1_000072,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+"네, 조금 전에 주문을 했거든요? 그런데 그 검정이 자연 검정이 아닌것 같아서요.",0,call,future_holdout,future_holdout_call_v1_000073,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+네 다행히 그 후에 사용 내역은 없는 것으로 확인됩니다.,0,call,future_holdout,future_holdout_call_v1_000074,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+어떤 기간의 적금 금리를 알려드릴까요?,0,call,future_holdout,future_holdout_call_v1_000075,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+"고객님, 무이자 오개월 할부 결제하시겠습니까?",0,call,future_holdout,future_holdout_call_v1_000076,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+이율이 높다고하는데 어떻게 되나요?,0,call,future_holdout,future_holdout_call_v1_000077,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+보고 버튼 누르시면 이렇게 뜨신다는 말씀이신가요?,0,call,future_holdout,future_holdout_call_v1_000078,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+네. 그럼 반품 진행해 주세요.,0,call,future_holdout,future_holdout_call_v1_000079,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객질문(요청)
+상품 색상은 블랙 화이트 그레이 있습니다. 어떤 색상으로 해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000080,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+네. 현재 택배 기사님마다 달라서 언제 회수하러 갈지는 정확히 저희가 말씀을 못 드립니다. 더 문의할 사항 없습니까?,0,call,future_holdout,future_holdout_call_v1_000081,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+그니까요.이게 아직안와서요.,0,call,future_holdout,future_holdout_call_v1_000082,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+제가 주문한 상품이 있는데 그 해피콜은 아닌건가요?,0,call,future_holdout,future_holdout_call_v1_000083,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객질문(요청)
+분할보험료 미납시 어떻게 되나요?,0,call,future_holdout,future_holdout_call_v1_000084,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+네 고객님 기다리시게 해서 죄송합니다.,0,call,future_holdout,future_holdout_call_v1_000085,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사답변
+ㅇㅇㅇ 다시 ㅇㅇ ㅇㅇㅇ동 ㅇㅇㅇ호 에요.,0,call,future_holdout,future_holdout_call_v1_000086,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+네 네 한번 해보도록 하겠습니다. 알겠습니다. 고맙습니다,0,call,future_holdout,future_holdout_call_v1_000087,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객답변
+이십삼일 주문하신 프리무브 슬림핏 레깅스 사종 주문 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000088,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+입금 계좌와 금액은 문자 발송해 드리겠습니다 고객님 현금 영수증 발행해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000089,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"네, 칠월 이십칠일에 주문하신 플로쥬 남성 소가죽 스트랩 샌들 브라운 색상 이백육십으로 주문하셨는데 맞습니까?",0,call,future_holdout,future_holdout_call_v1_000090,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+그래요? 저거 맛이 있는지 모르겠네요.,0,call,future_holdout,future_holdout_call_v1_000091,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+그럼 고객님 주문 도와드리고 배송 진행해도 될까요?,0,call,future_holdout,future_holdout_call_v1_000092,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+교환 처리되었습니다. 회수된 상품에 누락이 있을 경우 교환이 어려울 수 있다는 점 사전에 안내드리니 양해 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000093,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+네 지금 하시면 또 오류가 날 수 있기 때문에 삼십분 지나서 진행 한번 해보시겠어요?,0,call,future_holdout,future_holdout_call_v1_000094,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+구성 중 화이트 색상 한개만 오일 무료 체험 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000095,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+ㅇㅇㅇ고객님 반갑습니다. 연락처도 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000096,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+가족분이 인터넷뱅킹으로 확인하실 수 있으냐는 말씀이신가요?,0,call,future_holdout,future_holdout_call_v1_000097,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사질문(요청)
+"ㅇㅇㅇ 선생님, 처리되면 연락드리겠습니다.",0,call,future_holdout,future_holdout_call_v1_000098,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+아 그러십니까? 먼저 고객님 교환하시는 사이즈 확인해 드리겠습니다. 잠시만 기다려주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000099,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+300원씩 매달 결재된거 같은데? 확인해보려구요?,0,call,future_holdout,future_holdout_call_v1_000100,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+펀드수익률을 조회할 수 있나요?,0,call,future_holdout,future_holdout_call_v1_000101,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+확인 가능하다구요 방법이 어떻게 되는데요?,0,call,future_holdout,future_holdout_call_v1_000102,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+네 주문한 내용 확인해보도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000103,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+서울시 강남구 ㅇㅇ로 ㅇㅇㅇ ㅇㅇㅇ ㅇㅇㅇ입니다.,0,call,future_holdout,future_holdout_call_v1_000104,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객답변
+상해 응급치료 보상 담보도 있나요?,0,call,future_holdout,future_holdout_call_v1_000105,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+네. 남성용 신발을 샀는데 사이즈가 크네요.,0,call,future_holdout,future_holdout_call_v1_000106,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객질문(요청)
+"우대 금리 상품 가입은 인터넷 또는 은행창구, 어플리케이션을 통해서 가입하시면 됩니다.",0,call,future_holdout,future_holdout_call_v1_000107,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+언제까지 써야 해요?,0,call,future_holdout,future_holdout_call_v1_000108,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+네 제가 원하는 날짜랑 맞지 않아서요.,0,call,future_holdout,future_holdout_call_v1_000109,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객답변
+네? 무슨 말씀이신가요?,0,call,future_holdout,future_holdout_call_v1_000110,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+네 여러 가지 권한 신청하셨는데요. 혹시 코로나 관련 업무 보시려고 신청하셨나요?,0,call,future_holdout,future_holdout_call_v1_000111,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+불편 드려 죄송합니다. 교환 접수되어 택배 기사님이 수거하러 가실 예정입니다.,0,call,future_holdout,future_holdout_call_v1_000112,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+경험생명표는 구체적으로 무엇을 기록한 위험률인가요?,0,call,future_holdout,future_holdout_call_v1_000113,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+그래서 고유 번호 수령 후에 십오일 이내에 미사용하실 때에만 취소가 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000114,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+회사 등급에따라 년 0.486%-1.945%사이입니다,0,call,future_holdout,future_holdout_call_v1_000115,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+고객님께서 가지신 휴대전화번호는 어떻게 되십니까?,0,call,future_holdout,future_holdout_call_v1_000116,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+고객님 카드 번호 끝 네자리 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000117,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+고객님 이 상품 그러면은 제가 취소하고 재주문 도와드려도 되겠습니까?,0,call,future_holdout,future_holdout_call_v1_000118,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+네 여자 거를 주문했는데 남자 백십으로요.,0,call,future_holdout,future_holdout_call_v1_000119,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객질문(요청)
+무통장 입금으로 하셔도 됩니다.,0,call,future_holdout,future_holdout_call_v1_000120,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+상단에 보시면 권한 부가 정보라고 볼 수 있어요.,0,call,future_holdout,future_holdout_call_v1_000121,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+맞아요. 주식을 매도했는데 출금이 되지 않아요.,0,call,future_holdout,future_holdout_call_v1_000122,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객답변
+네 행거 주문하려고 하는데요.,0,call,future_holdout,future_holdout_call_v1_000123,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+네. 잠시만요. 승인하실 분 성함이 ㅇㅇㅇ이신가요?,0,call,future_holdout,future_holdout_call_v1_000124,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+잠시만요. ㅇㅇㅇ 선생님요?,0,call,future_holdout,future_holdout_call_v1_000125,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+아 알겠어요. 감사합니다. 아 그럼 다 끝난 건가요?,0,call,future_holdout,future_holdout_call_v1_000126,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,고객질문(요청)
+우선 손바닥과 손바닥을 마주 대고 문질러 주시고요.,0,call,future_holdout,future_holdout_call_v1_000127,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+"네, 연말 잘 보내세요.",0,call,future_holdout,future_holdout_call_v1_000128,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+행복을 전하는ㅇㅇ쇼핑 ㅇㅇㅇ입니다,0,call,future_holdout,future_holdout_call_v1_000129,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+타 증권사에 비해 비싼건가요?,0,call,future_holdout,future_holdout_call_v1_000130,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+네 그리고 병원에서 조회가 안 된다고 이미 등록돼 있다고 나온다고 합니다.,0,call,future_holdout,future_holdout_call_v1_000131,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+선생님 이름으로 말씀해주세요. 이름도 가능하십니다.,0,call,future_holdout,future_holdout_call_v1_000132,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+행복을 여는 ㅇㅇ쇼핑 ㅇㅇㅇ입니다.,0,call,future_holdout,future_holdout_call_v1_000133,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+만기 보험금 신청하고 싶은데요.,0,call,future_holdout,future_holdout_call_v1_000134,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+백 사이즈로 바꿔 주세요.,0,call,future_holdout,future_holdout_call_v1_000135,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객답변
+해지 거부할 수도 있어요?,0,call,future_holdout,future_holdout_call_v1_000136,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+네 고객님 전화 번호 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000137,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+내부 착용만 하시고 외부 착용이나 세탁 안 하신 거 맞으시죠?,0,call,future_holdout,future_holdout_call_v1_000138,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+아 죄송합니다. ㅇㅇㅇ 고객님 맞으십니까?,0,call,future_holdout,future_holdout_call_v1_000139,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+네 심사 후 정확한 한도를 알 수 있습니다,0,call,future_holdout,future_holdout_call_v1_000140,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+예 그러면 이거 말고 다른 제품 주문하신 거 제가 내용 좀 봐드릴게요.,0,call,future_holdout,future_holdout_call_v1_000141,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+저희는 그런 식으로 하는 건 아니구요 고객님께서 원하는 사이즈를 말씀해 주셔야 진행이 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000142,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사답변
+네. 두 가지 다 신청해주시면 되세요.,0,call,future_holdout,future_holdout_call_v1_000143,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사답변
+서울시청 공식 블로그와 인스타그램에 매일 업로드되고있습니다.,0,call,future_holdout,future_holdout_call_v1_000144,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+"네, 고객님 업체에서 입금이 확인되어 반품 접수 진행해 드리도록 하겠습니다.",0,call,future_holdout,future_holdout_call_v1_000145,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, 그럼 기업 은행 계좌 번호와 금액 문자로 발송하겠습니다.",0,call,future_holdout,future_holdout_call_v1_000146,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+"네, 고객님 통화 가능하세요?",0,call,future_holdout,future_holdout_call_v1_000147,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+본 상품은 세트 상품으로 부분 교환이나 부분 반품 어려운 점 양해 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000148,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+아 그러십니까? 그럼 제가 우선 고객님의 정보 확인 후 도움드리겠습니다. 전화 주신 고객님의 성함과 휴대폰 번호 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000149,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+그렇다면 50세 이후의 보험료는 대략 OOOO원이 될거라 예상됩니다.,0,call,future_holdout,future_holdout_call_v1_000150,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+주문하셨던 상품이 네오세이프 일회용 마스크 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000151,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+지로번호 7자리 입력->전자납부번호 입력 후 확인 버튼 눌러주시면 됩니다.,0,call,future_holdout,future_holdout_call_v1_000152,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+"이자 또는 보험료가 연체중이거나 금융상의 금융거래 등이 양호하지 못할 경우 대출 제한 사유가 되며, 투기지역내 아파트담보대출은 경우에도 대출제한 사유가 됩니다.",0,call,future_holdout,future_holdout_call_v1_000153,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+고객님 받으실 분 전화번호도 말씀 부탁 드리겠습니다,0,call,future_holdout,future_holdout_call_v1_000154,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+두번씩 빼가는 일이 있나요?,0,call,future_holdout,future_holdout_call_v1_000155,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+가입기간동안 보험료는 월납이었나요?,0,call,future_holdout,future_holdout_call_v1_000156,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+그럼 부모로서 시험일까지 건강 잘 유지하도록 챙겨주는게 최선이겠네요.,0,call,future_holdout,future_holdout_call_v1_000157,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객답변
+네 고객님 정보 확인후 교환으로 도와 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000158,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+대출신청할때 필요한게 있나요?,0,call,future_holdout,future_holdout_call_v1_000159,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+소중한 개인정보 고맙습니다. 다음으로 상품 정보로 넘어가도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000160,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+그러면 업체 한번 확인해서 회수해서 교환 가능한지 그렇게 알아보고 다시 연락을 드릴께요.,0,call,future_holdout,future_holdout_call_v1_000161,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사답변
+고객님 오늘은 정확한 상담이 어려워서 상담 예약 남겨놓으시면 평일 기준 업체 전문 상담사가 전화드려서 자세하게 상담 후 결정하시는 상품인데요.,0,call,future_holdout,future_holdout_call_v1_000162,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+제가 새로 그 발령을 받아가지고요 환자 감시 병원체 신고 유저 권한 신청을 했어요.,0,call,future_holdout,future_holdout_call_v1_000163,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+알겠습니다. 모바일에서는 ㅇㅇㅇ보건소에서 관리하는 걸로 되어있다는 말이지요?,0,call,future_holdout,future_holdout_call_v1_000164,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+그러면 고객님 제가 확인해 드리겠습니다. 잠시만 기다려주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000165,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+제가 그래서 지금 다시 하고 있어요. 잠시만요.,0,call,future_holdout,future_holdout_call_v1_000166,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객질문(요청)
+상품권은 핸드폰 번호로 전송됩니다.,0,call,future_holdout,future_holdout_call_v1_000167,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+보편적으로 미디움 같은 경우는 이십팔에서 이십구 정도 되고요. 라지는 삼십에서 삼십이 정도 됩니다. 그리고 엑스라지는 삼십삼 점오 정도로 획인 됩니다.,0,call,future_holdout,future_holdout_call_v1_000168,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+그 전에 교회 예배에서 걸렸을 가능성이 있습니다.,0,call,future_holdout,future_holdout_call_v1_000169,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+예 고객님 바로 주문 도와드리겠습니다. 배송 받을 주소지 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000170,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+"계좌번호 입력하시고, #",0,call,future_holdout,future_holdout_call_v1_000171,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+네. 안전한 결제를 위해 카드 인증 에이알에스 연결해 드리겠습니다. 안내 멘트에 따라 카드 비밀번호 앞 두 자리를 숫자로 입력 부탁드립니다. 연결하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000172,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+네 고객님. 사고로 인한 큰 피해가 없으셨길 바랍니다.,0,call,future_holdout,future_holdout_call_v1_000173,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+문의가 와서 그렇게 안내해드렸어요.,0,call,future_holdout,future_holdout_call_v1_000174,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사답변
+확진자들께서 역학조사를 성심성의껏 응해주시길 바랍니다.,0,call,future_holdout,future_holdout_call_v1_000175,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+아 네 그러셨어요 그럼 반품 접수 돼있는 거 취소를 하고 삼십육으로 사이즈 교환을 해 드리겠습니다,0,call,future_holdout,future_holdout_call_v1_000176,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품 ,상담사질문(요청)
+그럼 이제 몇년뒤면 모든 직장인들은 모두 가입을 해햐한단말인가요?,0,call,future_holdout,future_holdout_call_v1_000177,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+이 상품 반품 접수가 돼서 오늘 수거해 가셨거든요. 검정색은 교환 신청을 했었어요.,0,call,future_holdout,future_holdout_call_v1_000178,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,고객질문(요청)
+"네, 고객님 다름이 아니라 업체 쪽에서 반품 상품 확인해 봤는데, 한 세트가 없다고 하더라고요.",0,call,future_holdout,future_holdout_call_v1_000179,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+ㅇㅇ로 ㅇㅇㅇ ㅇㅇ아파트 ㅇㅇ동 ㅇㅇ호.,0,call,future_holdout,future_holdout_call_v1_000180,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+네 고객님 정보 등록 중에 있습니다. 잠시만 기다려 주세요.,0,call,future_holdout,future_holdout_call_v1_000181,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+아 주문이 안 되어있어요?,0,call,future_holdout,future_holdout_call_v1_000182,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+네 수고하십니다. 제가 주문한 거 확인 좀 해주세요.,0,call,future_holdout,future_holdout_call_v1_000183,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+여성용 못 받으셨습니까?,0,call,future_holdout,future_holdout_call_v1_000184,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+우선은 보관만 해주세요. 나중에 요청드릴께요.,0,call,future_holdout,future_holdout_call_v1_000185,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+ㅇㅇ다시 ㅇㅇ ㅇㅇㅇ호,0,call,future_holdout,future_holdout_call_v1_000186,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+체결이 되었는지 좀 봐주시겠어요?,0,call,future_holdout,future_holdout_call_v1_000187,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+사본이런것들 그냥 사진으로 찍어도 되죠? 스캔으로 해야하나요?,0,call,future_holdout,future_holdout_call_v1_000188,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+네 접수되었습니다.,0,call,future_holdout,future_holdout_call_v1_000189,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 통합으로만 표기됩니다.,0,call,future_holdout,future_holdout_call_v1_000190,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+"고객님 ㅇㅇㅇㅇ 처음 이용이시면 서비스 제공을 위해 성함과 생년월일, 성별, 주소, 연락처 등록하고 있습니다. 이에 동의하십니까?",0,call,future_holdout,future_holdout_call_v1_000191,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+일단 정보 확인부터 하겠습니다. 고객님의 성함과 주소 말씀해주시겠어요?,0,call,future_holdout,future_holdout_call_v1_000192,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+어. 배송 준비 중입니다.,0,call,future_holdout,future_holdout_call_v1_000193,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+고객님께서 상품 받아 볼 배송지 주소가 현재 경기 시흥시 ㅇㅇ로 확인되고 있습니다.,0,call,future_holdout,future_holdout_call_v1_000194,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+네 선생님. 기다려서 감사합니다. 전수 감시 유저 승인 처리 완료해 드렸습니다.,0,call,future_holdout,future_holdout_call_v1_000195,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사질문(요청)
+아 그러십니까. 혹시 어느 은행이 편하십니까?,0,call,future_holdout,future_holdout_call_v1_000196,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+담보대출을 실행하신 지점으로 가시는 것이 좋지만 다른 지점에서도 처리 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000197,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+네 무이자 할부는 칠개월 사용하시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000198,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+그리고 과다하게 포장해서 광고하고 이벤트라고 너무 선전을 하는 바람에 이렇게 됐어요.,0,call,future_holdout,future_holdout_call_v1_000199,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,고객답변
+네 고객님 그러십니까.,0,call,future_holdout,future_holdout_call_v1_000200,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+네 고객님 이 상품 제일 작은 사이즈가 구십 사이즈입니다.,0,call,future_holdout,future_holdout_call_v1_000201,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+이백 삼십 오로 교환 접수 되었습니다. 더 문의할 사항은 없습니까?,0,call,future_holdout,future_holdout_call_v1_000202,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+네 고객님 등록된 카드가 없으셔서 전체 번호를 말씀해 주셔야 결제가 되십니다.,0,call,future_holdout,future_holdout_call_v1_000203,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+아 그러십니까. 저희 ㅇㅇ 쇼핑 처음 이용이셔서 정보 등록 후 주문 도와드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000204,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+네 이게 아마도 담당자님께 한 번 따로 확인을 해봐야 될 것 같은데요.,0,call,future_holdout,future_holdout_call_v1_000205,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+홈페이지에서도 해지가 되나요?,0,call,future_holdout,future_holdout_call_v1_000206,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+공인중개사무소를 이용하지 않으면 대출이 안되는 거에요?,0,call,future_holdout,future_holdout_call_v1_000207,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+연공제금액한도만큼이시면 월 33만원씩 납입하시면됩니다,0,call,future_holdout,future_holdout_call_v1_000208,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+어떤건지 알수 있을까요?,0,call,future_holdout,future_holdout_call_v1_000209,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객질문(요청)
+인터넷뱅킹으로 가능하며 로그인하시고 이체-자동이체 서비스를 선택하세요,0,call,future_holdout,future_holdout_call_v1_000210,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+고객님 그건 모바일로 앱에 가입하신 후에 국민카드로 결제하실 때 적용되는 할인입니다. 카드로 하시겠어요?,0,call,future_holdout,future_holdout_call_v1_000211,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+선생님 죄송하지만 탈퇴를 하고 다시 진행을 해드려도 될까요?,0,call,future_holdout,future_holdout_call_v1_000212,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,상담사질문(요청)
+네 맞습니다 고객님 순차적으로 방문을 하고 있기 때문에 경비실에다 문의하실 수 있도록 내용 기재를 해드릴 테니 경비실에도 고객님 상품 분실되지 않게끔만 보관을 해달라고 전달 좀 부탁드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000213,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+네 어떻게 교환해 드릴까요?,0,call,future_holdout,future_holdout_call_v1_000214,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+고생했어요. 수고하세요.,0,call,future_holdout,future_holdout_call_v1_000215,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+"지금 방송하는거, 저는 육육을 입는데.",0,call,future_holdout,future_holdout_call_v1_000216,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객답변
+"네, 질문의 답변 감사합니다.",0,call,future_holdout,future_holdout_call_v1_000217,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객답변
+결제해 주신 카드는 상품이 정상적으로 회수되어 확인 후에 영업일 기준 삼일에서 사일 안에 취소됩니다.,0,call,future_holdout,future_holdout_call_v1_000218,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+장염약 복용도 같이 하고 계신가요,0,call,future_holdout,future_holdout_call_v1_000219,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+기다려 주셔서 감사합니다. 상품은 주문 다음 날 토요일 일요일 공휴일 제외하고 삼일 이내 배송이 되는 걸로 확인이 됩니다.,0,call,future_holdout,future_holdout_call_v1_000220,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+ㅇ자 ㅇ자 ㅇ자. 전화 번호 확인 부탁드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000221,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+네 여기서 저희 검사한 거 성적서를 보려고 하는데 조회가 안 되는데 업체에서는 정기검사 쓴다고 하거든요. 어떻게 해야 되나요?,0,call,future_holdout,future_holdout_call_v1_000222,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+확인 감사합니다. 회수도 동일한 곳에서 진행해 드리겠습니다. 상품은 받은 그대로 포장을 해주시면 택배 기사가 오일 안에 수거할 예정이며.,0,call,future_holdout,future_holdout_call_v1_000223,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+혹시 불안하시면 해당은행에 문의를 하시겠어요?,0,call,future_holdout,future_holdout_call_v1_000224,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사질문(요청)
+외국인의 치료비를 대한민국 정부에서 부담하죠?,0,call,future_holdout,future_holdout_call_v1_000225,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+네 방송하는 상품 주문하려고 하는데요.,0,call,future_holdout,future_holdout_call_v1_000226,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+지금 신청 가능한가요?,0,call,future_holdout,future_holdout_call_v1_000227,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+이건 그럼 선생님 그 사용자 시스템 로그인 담당하는 부서가 따로 있는데요.,0,call,future_holdout,future_holdout_call_v1_000228,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+아 그러셨어요. 안내 고맙습니다. 저는 환불을 빨리 진행해달라고 한게 그거 때문에요.,0,call,future_holdout,future_holdout_call_v1_000229,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객질문(요청)
+교환 반품은 배송 받으신 날 로부터 십오일 이내 연락 주셔야 하며 제품 하자 외에는 택 제거 외부 착용 세탁 기간 경과 시 교환 반품이 불가한 점 양해 부탁 드리구요. 세트 상품으로 부분 교환 반품 불가입니다.,0,call,future_holdout,future_holdout_call_v1_000230,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+장례진행시 말씀이십니까?,0,call,future_holdout,future_holdout_call_v1_000231,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+네. 그리고 다음은 ㅇㅇㅇ님이거든요?,0,call,future_holdout,future_holdout_call_v1_000232,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+생존치료비 종합보장이라는게 뭔가요?,0,call,future_holdout,future_holdout_call_v1_000233,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+"네, 오늘 환불 처리를 해드리면 실제 입금까지는 평일 기준 삼일 정도 소요될 예정입니다.",0,call,future_holdout,future_holdout_call_v1_000234,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, 감사합니다. 다음번엔 더 좋은 상품으로 찾아뵙겠습니다. ㅇㅇㅇ이었습니다.",0,call,future_holdout,future_holdout_call_v1_000235,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+성함과 휴대폰 전화 번호 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000236,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+네. 금융기관의 정책에 따라 특판 대출 상품이 나오기도 합니다.,0,call,future_holdout,future_holdout_call_v1_000237,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+ㅇㅇㅇ 맞아요. 그거 아래에 입력해 놨거든요. 아래에. 오월 삼십일 것 맞아요.,0,call,future_holdout,future_holdout_call_v1_000238,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객답변
+네 현재 방송 중인 월드컵 여성 숨쉬는 에어런닝화 슬리퍼 세트 이만 구천 팔백원 상품 맞으십니까?,0,call,future_holdout,future_holdout_call_v1_000239,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 색상이랑 사이즈 말씀 부탁 드립니다,0,call,future_holdout,future_holdout_call_v1_000240,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+그러십니까 고객님. 정보 확인 후 도와드리겠습니다. 성함과 휴대폰 번호 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000241,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+에이에스 한다고 해도 업체에서 잘 볼 거 같지도 않으니 에이에스 접수 취소해 주세요.,0,call,future_holdout,future_holdout_call_v1_000242,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객질문(요청)
+"고객님, 저도 임직원이기는 마찬가지입니다. 소비자 보호팀에 말씀하신 내용 전달하겠습니다.",0,call,future_holdout,future_holdout_call_v1_000243,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+아닙니다. 단순봉합술의 경우 약관상 인정하는 수술이 아니므로 보상되지 않습니다.,0,call,future_holdout,future_holdout_call_v1_000244,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+네. ㅇㅇ년ㅇㅇ월ㅇㅇ일이요.,0,call,future_holdout,future_holdout_call_v1_000245,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객답변
+네 상담원 ㅇㅇㅇ였습니다,0,call,future_holdout,future_holdout_call_v1_000246,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사답변
+아 그러십니까? 저희 ㅇㅇ쇼핑 처음 이용이시면 고객 정보 등록 후 주문 도와드려도 되겠습니까?,0,call,future_holdout,future_holdout_call_v1_000247,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, 다른 문의 사항은 없으십니까?",0,call,future_holdout,future_holdout_call_v1_000248,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,AS,상담사질문(요청)
+연락처 안내해 드리겠습니다. ㅇㅇㅇ ㅇㅇㅇ ㅇㅇㅇㅇ번입니다.,0,call,future_holdout,future_holdout_call_v1_000249,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사질문(요청)
+네 오오로 해주세요.,0,call,future_holdout,future_holdout_call_v1_000250,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+그럼 제가세금우대한도 변경도 가능한건가요?,0,call,future_holdout,future_holdout_call_v1_000251,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+네. 맞아요. 그걸로 해주세요.,0,call,future_holdout,future_holdout_call_v1_000252,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+혹시 브라우저를 크롬으로 접속하신 건가요?,0,call,future_holdout,future_holdout_call_v1_000253,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,상담사질문(요청)
+아. 그럼 파손만 넣을수 있단 건가요?,0,call,future_holdout,future_holdout_call_v1_000254,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객답변
+네 그럼 백오 사이즈 상품 받으실 곳 주소가 충북 청주시 서원구 구룡령로 맞으십니까?,0,call,future_holdout,future_holdout_call_v1_000255,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+네 ㅇㅇㅇ환자 신고 건은 이미 승인이 다 난 상태이기 때문에 삭제를 하고 싶으시면 본부 반려 시도 반려 받아서 관할 보건소에서 삭제가 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000256,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+네 문자발송해드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000257,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+"아 네, 보니까 지금 할인이 많이 되어서 사만 이천구백 원 최종적으로 결제가 되네요.",0,call,future_holdout,future_holdout_call_v1_000258,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"고객님, 처음에 혹시 이천 오백원으로 안내 받으셨어요?",0,call,future_holdout,future_holdout_call_v1_000259,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+그럼 혹시 6개월 전에 제가 팔을 다쳐서 병원에 갔었는데 그것도 보상 받을 수 있나요?,0,call,future_holdout,future_holdout_call_v1_000260,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+그럼 신규 국내 확진자 수는요?,0,call,future_holdout,future_holdout_call_v1_000261,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+이거를 신청할까 싶어서요.,0,call,future_holdout,future_holdout_call_v1_000262,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+"청구시에는 합의금산출내역서, 치료비지급결의서, 진단서, 입퇴원확인서 등이 필요합니다.",0,call,future_holdout,future_holdout_call_v1_000263,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+네. 고객님. 불편을 드려 죄송합니다. 바로 반품 접수 도와드리도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000264,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+혹시 코로나 관련 업무 처리하시고자 권한 신청하시는 건가요?,0,call,future_holdout,future_holdout_call_v1_000265,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+아 그럼 화장지는 바로 버리니까 더 낫고 옷소매에는 비말이 남아있겠네요.,0,call,future_holdout,future_holdout_call_v1_000266,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객답변
+그러십니까? 네 먼저 고객님의 정보를 확인한 후에 도움 드리도록 하겠습니다. 고객님의 성함과 전화번호 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000267,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,AS,상담사질문(요청)
+고객님 현재 방송 중인 상품 주문 도와드릴까요?,0,call,future_holdout,future_holdout_call_v1_000268,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+자동 주문 천원 할인 혜택드려서 십일만 팔천원 결제 도움드리겠습니다. 결제는 카드로 하시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000269,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+네. 확인해 주셔서 감사합니다. 배송 받을 주소는 경기 김포시 ㅇㅇㅇ ㅇㅇ ㅇㅇ ㅇㅇㅇ 확인됩니다.,0,call,future_holdout,future_holdout_call_v1_000270,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 무거운 편은 아닙니다.,0,call,future_holdout,future_holdout_call_v1_000271,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사답변
+전화 번호 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000272,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+경기도 부천시 ㅇㅇㅇ ㅇㅇㅇㅇ ㅇㅇ ㅇㅇㅇ동 ㅇㅇㅇ호로 바뀌었는데요?,0,call,future_holdout,future_holdout_call_v1_000273,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+다시 한번 말씀 부탁 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000274,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+누적 확진자 중 가장 비중이 적은 층이 20대와 30대 인 것은 맞습니다.,0,call,future_holdout,future_holdout_call_v1_000275,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+"네, ㅇㅇ년 ㅇㅇ월 ㅇㅇ일이요.",0,call,future_holdout,future_holdout_call_v1_000276,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+혹시 그 시스템 로그인하시면 어떤 화면이 뜨실까요?,0,call,future_holdout,future_holdout_call_v1_000277,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사질문(요청)
+내용은 다 정상적으로 작업되어 있다고 하신 거죠?,0,call,future_holdout,future_holdout_call_v1_000278,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+아 ㅇㅇㅇ님이요. 그러면 저희 고객님께 안내하고 환불 처리 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000279,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"행복을 전하는 ㅇㅇㅇㅇ, ㅇㅇㅇ 입니다.",0,call,future_holdout,future_holdout_call_v1_000280,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사답변
+"네, 그러면 아까 선생님이 말씀해 주신 것처럼 왼쪽에 있는 주소는 저희가 확인을 할 수가 없는 거네요?",0,call,future_holdout,future_holdout_call_v1_000281,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객질문(요청)
+지금 학교 정상 등교 인가요?,0,call,future_holdout,future_holdout_call_v1_000282,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+"네, 최대 5년입니다.",0,call,future_holdout,future_holdout_call_v1_000283,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+"TV에 스포츠를 보면 운동선수들은 마스크를 착용하지 않던데, 왜 그렇죠?",0,call,future_holdout,future_holdout_call_v1_000284,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+신규시 1g 이상입니다.,0,call,future_holdout,future_holdout_call_v1_000285,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+무이자 할부 오개월까지 가능합니다. 할부 도와드릴까요?,0,call,future_holdout,future_holdout_call_v1_000286,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 며칠 전에 뱅뱅 바지를 주문했었거든요.,0,call,future_holdout,future_holdout_call_v1_000287,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+필요서류 지참시 보호자분만 오셔도 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000288,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+네 고객님 상담 접수 도와드릴까요?,0,call,future_holdout,future_holdout_call_v1_000289,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+대출을 받고 주의해야할점이 있나요?,0,call,future_holdout,future_holdout_call_v1_000290,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+아 그러세요. 고객 정보 확인 후에 상품 확인해서 안내 드리겠습니다. 성함과 전화 번호 말씀해주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000291,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+ㅇㅇㅇㅇㅇ지원 쪽에 맞나요?,0,call,future_holdout,future_holdout_call_v1_000292,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+그럼 두 개 가입해두는 게 좋은 거네요?,0,call,future_holdout,future_holdout_call_v1_000293,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+네. 도로명 주소로는 부산광역시 금정구 ㅇㅇㅇ길 ㅇㅇㅇ ㅇㅇㅇ 로 나오는데 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000294,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+현재 이 번호로 조회되는 정보가 없습니다.,0,call,future_holdout,future_holdout_call_v1_000295,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사답변
+말씀하신 주소 확인하고 있습니다. 잠시만 기다려주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000296,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+그래서 제가 안전 관리 플랫폼까지 와서 신청을 했거든요.,0,call,future_holdout,future_holdout_call_v1_000297,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객답변
+서울 특별시 도봉구 ㅇㅇㅇ ㅇㅇㅇㅇ입니다.,0,call,future_holdout,future_holdout_call_v1_000298,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객답변
+쇼핑 호스트가 입은 사이즈가 백오 사이즈고 여성이 입은 사이즈가 구십오 사이즈요.,0,call,future_holdout,future_holdout_call_v1_000299,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사답변
+"사망, 재해, 질병, 입원등과 같은 사람의 생명이나 재산피해등을 보험사고라고 합니다.",0,call,future_holdout,future_holdout_call_v1_000300,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+네 그러면 고객님 불편하지 않도록 주문에 관한 문자만 발송해 드리도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000301,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사답변
+3회 오류시 접근이 제한됩니다..,0,call,future_holdout,future_holdout_call_v1_000302,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+네. 고객님 등록이 안되어 있습니다. 등록해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000303,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+네. 안녕하세요. 저는 ㅇㅇㅇ 요양병원의 야간 당직 근무를 하는 의사인데요.,0,call,future_holdout,future_holdout_call_v1_000304,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+저희 ㅇㅇㅇㅇ 보건소인데요.,0,call,future_holdout,future_holdout_call_v1_000305,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+매일매일 업데이트 되고 있는거죠?,0,call,future_holdout,future_holdout_call_v1_000306,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+네 무슨 물건을 사야 되나 싶어서 물건 구매 누르고 쿠폰 적용 더 가능한 쿠폰이 없다고 떠가지고요.,0,call,future_holdout,future_holdout_call_v1_000307,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+네 방송 중인 레드 캠프 남녀 공용 트레이닝 세트 사만 구천구백원 상품으로 주문해 드릴까요?,0,call,future_holdout,future_holdout_call_v1_000308,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+두가지가 중복되는 내용이 아니시니 그렇게 하시는게 좋으실 것 같습니다.,0,call,future_holdout,future_holdout_call_v1_000309,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+고객님께서 문의주셨던 탈모 치료기 제품 혹시 업체 쪽에서 수거해 가셨나요?,0,call,future_holdout,future_holdout_call_v1_000310,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+최초 시설 검사나 정기 재검사 신청하실 수 있으며 검사 성적서 출력도 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000311,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사답변
+어떤 부분 청구하실건가요?,0,call,future_holdout,future_holdout_call_v1_000312,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사질문(요청)
+그래서 상품 배송 받으셨는지 확인차 연락드렸어요.,0,call,future_holdout,future_holdout_call_v1_000313,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+인터넷뱅킹으로 등록 방법은 어떤 건가요?,0,call,future_holdout,future_holdout_call_v1_000314,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+네 확인하겠습니다. ㅇㅇㅇㅇㅇㅇ ㅇㅇ ㅇㅇㅇㅇㅇㅇ맞으신가요?,0,call,future_holdout,future_holdout_call_v1_000315,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+네 사업자 번호 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000316,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+네. 시장상황에 맞춘 펀드변경이 가능해서 적극적인 투자가 가능합니다.,0,call,future_holdout,future_holdout_call_v1_000317,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+네 고객님 실례지만 제품 택을 제거하거나 밖에서 입지 않으신 거 맞으시죠?,0,call,future_holdout,future_holdout_call_v1_000318,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+네 카드 소유주이신 ㅇㅇㅇ고객님 생년월일 여섯 자리 한번 더 확인 부탁드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000319,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, CD기에서 현금출금서비스를 받아보실 수 있습니다.",0,call,future_holdout,future_holdout_call_v1_000320,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+문의사항이 있습니다. 증권계좌 상태이 궁금한데요.,0,call,future_holdout,future_holdout_call_v1_000321,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+네 받으시는 분 성함 먼저 말씀 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000322,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+수령하실 주소는 ㅇㅇ광역시 ㅇㅇ구 ㅇㅇ로 맞으십니까?,0,call,future_holdout,future_holdout_call_v1_000323,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+예 맞습니다. 고객님 실례지만 배송지가 서울시 ㅇㅇ구 ㅇㅇ로가 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000324,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+니트로 된 후드 상의와 하의가 있구요. 패딩 베스트는 폴리에스터 충전재로 되어 있구요.,0,call,future_holdout,future_holdout_call_v1_000325,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 신청 가능합니다,0,call,future_holdout,future_holdout_call_v1_000326,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+네 시스템에서 신청을 먼저 해주셔야 되세요.,0,call,future_holdout,future_holdout_call_v1_000327,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사답변
+전수 감시 병원체 확인 유저 이것만 있으면 그러면 이전 보고 웹보고 검사 의뢰 역학 조사까지 다 가능한 건가요?,0,call,future_holdout,future_holdout_call_v1_000328,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객질문(요청)
+아니요 배송비 없습니다.,0,call,future_holdout,future_holdout_call_v1_000329,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사답변
+이잼 접이식 옷걸이 주문 할려구요.,0,call,future_holdout,future_holdout_call_v1_000330,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+안전한 결제를 위해 카드 인증 에이알에스를 연결해 드리겠습니다. 안내에 따라 카드 비밀 번호 앞 두 자리 입력 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000331,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+"네, 고객님 칠일 기간 경과 시에 교환 반품이 어려 울 수 있습니다.",0,call,future_holdout,future_holdout_call_v1_000332,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+금액 얼마나 하시나요?,0,call,future_holdout,future_holdout_call_v1_000333,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사질문(요청)
+생각 좀 해봐야겠네요.,0,call,future_holdout,future_holdout_call_v1_000334,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객답변
+네 업체에 확인해서 안내해 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000335,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사답변
+배송이 정확하게 언제 오나요?,0,call,future_holdout,future_holdout_call_v1_000336,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+또 문의하실 사항 있으십니까?,0,call,future_holdout,future_holdout_call_v1_000337,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+예 그럼 배송 안내는 저한테 문자로 오죠?,0,call,future_holdout,future_holdout_call_v1_000338,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+카카오나 네이버 페이 처럼 간편하군요?,0,call,future_holdout,future_holdout_call_v1_000339,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+네 방송 중인 페리젠슨 남성 터틀넥 니트 사종 삼만 구천원 상품으로 주문을 도와 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000340,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+매달 갚아야 하는 돈이 적은 방법은 어떤 것인가요?,0,call,future_holdout,future_holdout_call_v1_000341,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+진단 유형 별 추가서류만 구비하시면 됩니다.,0,call,future_holdout,future_holdout_call_v1_000342,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+아 이게 자동으로 하면은 할인되나요?,0,call,future_holdout,future_holdout_call_v1_000343,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+"네, 현재 방송 중인 제주 한라봉 육킬로 사만 구백원 상품 주문 맞으십니까?",0,call,future_holdout,future_holdout_call_v1_000344,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+안타깝게도 고객님 해당 부분은 기사에 따라 연락을 주기도 하고 안 하기도 하기 때문에 고객님 번거롭지 않도록 저희가 상품을 회수 전에 전화나 문자 달라고 메시지 넣어 드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000345,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사답변
+내가 사는 지역을 알 수 있을까요?,0,call,future_holdout,future_holdout_call_v1_000346,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+암을 완치한지 5년이 지났습니다.,0,call,future_holdout,future_holdout_call_v1_000347,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객답변
+네 아 지금 방송 중에 나오는 남자거 해주세요.,0,call,future_holdout,future_holdout_call_v1_000348,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+입금 확인되면 일주일 이내 배송 기사 방문하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000349,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+고객님 핸드폰 번호로 해드리면 될까요?,0,call,future_holdout,future_holdout_call_v1_000350,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+정보 확인 후 주문 도와드리겠습니다. 실례지만 성함과 휴대폰 번호 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000351,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"네, 소중한 정보 확인 감사합니다. 방송 중인 슬레진저 니트 스니커즈 슬립온 세트 이만 구천팔백원 상품 주문해드릴까요?",0,call,future_holdout,future_holdout_call_v1_000352,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 고객님 상품 회수지 경기도 남양주시 OOO로 이하 주소 확인 부탁드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000353,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+네. 남성용 색상과 사이즈 선택 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000354,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네. 이쪽으로 보내주세요.,0,call,future_holdout,future_holdout_call_v1_000355,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+아직 납입이 안 끝났죠?,0,call,future_holdout,future_holdout_call_v1_000356,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+선생님 혹시 죄송한데 지금 다시 한번 진행 가능하실까요?,0,call,future_holdout,future_holdout_call_v1_000357,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사질문(요청)
+고객님께서 구월 이십일에 주문하셨던 쿠진 나이프 케어 시즌 투 상품 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000358,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, 금액 넣어놨거든요, 자동으로 이체가 되나요?",0,call,future_holdout,future_holdout_call_v1_000359,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+"네, 배송됩니다. 어떤 걸로 하시겠어요?",0,call,future_holdout,future_holdout_call_v1_000360,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+금융결제원의 자금정산시간으로 20분간은 불가한 시간입니다.,0,call,future_holdout,future_holdout_call_v1_000361,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+이 상품 정 사이즈인가요?,0,call,future_holdout,future_holdout_call_v1_000362,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+방금 전에 방송했던 버팔로 여성 소가죽 스퀘어 엠보 로퍼 사만 구천원 상품 맞으십니까?,0,call,future_holdout,future_holdout_call_v1_000363,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, 어느 은행이 편하시겠습니까?",0,call,future_holdout,future_holdout_call_v1_000364,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+아니 선생님께서 신청한 것 중에서 전수감시만 신청 해드렸습니다.,0,call,future_holdout,future_holdout_call_v1_000365,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사답변
+고객님은 3년전에 가입 유지중이십니다.,0,call,future_holdout,future_holdout_call_v1_000366,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+이거는 선생님 저희 쪽이 아닌 ㅇㅇㅇㅇ번으로 문의를 해보시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000367,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+원하시는 사이즈는 어떻게 되시나요?,0,call,future_holdout,future_holdout_call_v1_000368,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"네, 요청하신 상품 천원 할인가 적용했구요.",0,call,future_holdout,future_holdout_call_v1_000369,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+제가 은행에 함께 가야하나요?,0,call,future_holdout,future_holdout_call_v1_000370,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+"네, 정보 확인 감사합니다. 엔프라니 프리미어 기초세트 오만 구천 오백원입니다.",0,call,future_holdout,future_holdout_call_v1_000371,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 원주시 ㅇㅇ로 ㅇㅇㅇ다시 ㅇㅇ번지요.,0,call,future_holdout,future_holdout_call_v1_000372,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+네 지금은 모두 인터넷 가입입니다,0,call,future_holdout,future_holdout_call_v1_000373,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+잠시만요. 병의원장에 신청 중으로 보이시나요?,0,call,future_holdout,future_holdout_call_v1_000374,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,상담사질문(요청)
+전 주소로 발송된 문서가 있는지 확인할 수 있을까요?,0,call,future_holdout,future_holdout_call_v1_000375,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+"네, 색상 화이트로 변경해 주세요.",0,call,future_holdout,future_holdout_call_v1_000376,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+네. 실례지만 저희 택배 기사가 수거할 때까지 냉장 보관이 가능하십니까?,0,call,future_holdout,future_holdout_call_v1_000377,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+블랙 라지로 주문 도와 드리겠습니다. 결제는 카드로 하시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000378,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네 사용하실수 없습니다,0,call,future_holdout,future_holdout_call_v1_000379,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+"네, 감사합니다. 국민 카드는 신용 카드인가요?",0,call,future_holdout,future_holdout_call_v1_000380,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+상품 반품 좀 하고 싶은데요.,0,call,future_holdout,future_holdout_call_v1_000381,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객질문(요청)
+병원체 신고는 있는데 확인은 없는데요,0,call,future_holdout,future_holdout_call_v1_000382,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객답변
+네 알겠습니다. 카드 정보는 삭제해 드리도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000383,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+만약 수도권으로 가면 금액이 또 달라지나요?,0,call,future_holdout,future_holdout_call_v1_000384,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+네. 그리고 일시불로 구매하실 경우에 이만원이 더 할인돼서 총 삼만원이 할인되세요.,0,call,future_holdout,future_holdout_call_v1_000385,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사답변
+등록된 번호로 발행하시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000386,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+그러시면 영업점을 방문하시는건 가능하실까요?,0,call,future_holdout,future_holdout_call_v1_000387,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+외국인 노동자들 보험가입에 대해 문의 좀 하려구요.,0,call,future_holdout,future_holdout_call_v1_000388,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+결제는 일시불로 해 드릴까요?,0,call,future_holdout,future_holdout_call_v1_000389,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+처음에 문의하셨던 ㅇㅇ병원은 시도 반려 상태이신 거잖아요?,0,call,future_holdout,future_holdout_call_v1_000390,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사질문(요청)
+네 ㅇㅇㅇ 배우자님 생년월일 여섯자리 말씀 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000391,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"안녕하세요 고객님, 어떤 것을 도와드릴까요?",0,call,future_holdout,future_holdout_call_v1_000392,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사질문(요청)
+영수증 분실을 대비하는 좋은 방법이 있나요?,0,call,future_holdout,future_holdout_call_v1_000393,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+소상공인 지원금 이라고 하는데요?,0,call,future_holdout,future_holdout_call_v1_000394,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+해외 치료건은 소견서와 영수증은 보유하고 계신거죠,0,call,future_holdout,future_holdout_call_v1_000395,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사질문(요청)
+네 하나만 취소하려구요.,0,call,future_holdout,future_holdout_call_v1_000396,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객질문(요청)
+배송은 또 따로 일요일 공휴일 제외하고 평균 삼일 정도 소요됩니다.,0,call,future_holdout,future_holdout_call_v1_000397,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+실손을 가입하려면 까다롭다고 하는데 맞나요?,0,call,future_holdout,future_holdout_call_v1_000398,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+본인이 대표이신가요?,0,call,future_holdout,future_holdout_call_v1_000399,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사질문(요청)
+네 반품을 하셔야 돼요. 고객님,0,call,future_holdout,future_holdout_call_v1_000400,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사답변
+아주 잘 맞추셨네요. 로또사셔야 겠어요. 이제 끝난 것이 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000401,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+그게 뭘로 되어있죠?,0,call,future_holdout,future_holdout_call_v1_000402,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+신청하면 바로 사용가능해지는거죠?,0,call,future_holdout,future_holdout_call_v1_000403,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+결제 카드하시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000404,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+2400만원 예금상품 안내해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000405,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사질문(요청)
+등록 버튼이요 누르시고요.,0,call,future_holdout,future_holdout_call_v1_000406,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+저희 수거할 주소로 배송 받으신 충북 청주시 상당구 ㅇㅇㅇ 으로 확인되는데 나머지 주소 확인 부탁드리겠습니다.,0,call,future_holdout,future_holdout_call_v1_000407,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+어떤 카드를 사용하셨나요?,0,call,future_holdout,future_holdout_call_v1_000408,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사질문(요청)
+"네, 맞아요. 지금 받았는데 충전이 안되네요.",0,call,future_holdout,future_holdout_call_v1_000409,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+다납부하면 만기인가요?,0,call,future_holdout,future_holdout_call_v1_000410,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+색깔은 너무 마음에 드는데 너무 커가지고 아 물건 없어요?,0,call,future_holdout,future_holdout_call_v1_000411,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객질문(요청)
+그거를 전체를 다시 보낼지 아니면 잘못 온 거 하나만 보낼지 그거에 대해서 전화 연락을 준다고 했는데 전화가 없어서 제가 오늘 전화 한거에요.,0,call,future_holdout,future_holdout_call_v1_000412,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,고객답변
+네 안녕하세요 선생님. ㅇㅇㅇㅇ시스템입니다.,0,call,future_holdout,future_holdout_call_v1_000413,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사질문(요청)
+아 그래요? 선생님 알만한 그런 감염병 담당하는 선생님은 없나요?,0,call,future_holdout,future_holdout_call_v1_000414,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+보건소를 안내드릴께요. 사시는 지역은 어디입니까?,0,call,future_holdout,future_holdout_call_v1_000415,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+부상발생금 특약의 경우 운전하다 발생한 부상은 물론 대중교통이용중 부상도 보장해줍니까?,0,call,future_holdout,future_holdout_call_v1_000416,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+어플로 올리시는 절차에 대해 궁금하신 건가요?,0,call,future_holdout,future_holdout_call_v1_000417,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사질문(요청)
+네 유효 기간 확인해 보겠습니다 잠시만 기다려주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000418,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+네 현재 말씀해주신 사항 확인 후에 연락드렸는데요.,0,call,future_holdout,future_holdout_call_v1_000419,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+그래서 이것도 승인 처리해드렸고요.,0,call,future_holdout,future_holdout_call_v1_000420,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+휴대폰 본인 확인절차와 보안카드 입력이 필요합니다.,0,call,future_holdout,future_holdout_call_v1_000421,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+선생님 혹시 연락처와 성함 좀 알 수 있을까요?,0,call,future_holdout,future_holdout_call_v1_000422,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,상담사질문(요청)
+"병원체 확인 유저는 저희한테 안 보여서요,",0,call,future_holdout,future_holdout_call_v1_000423,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+"네, 어떤 것이 궁금하신가요?",0,call,future_holdout,future_holdout_call_v1_000424,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사질문(요청)
+ㅇㅇㅇ고객님 소중한 정보 확인 감사합니다. 현재 방송 중인 아놀드 파마 피케이 카라 티셔츠 사종 육만 팔천원 주문해 드릴까요?,0,call,future_holdout,future_holdout_call_v1_000425,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+상품을 변경하는 제도상의 제한은 없습니다.,0,call,future_holdout,future_holdout_call_v1_000426,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+뷔페에서 밥을때를 제외 하곤 마스크를 꼭 써야되죠?,0,call,future_holdout,future_holdout_call_v1_000427,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+두개 다 아이보리 이백이십오 사이즈네요.,0,call,future_holdout,future_holdout_call_v1_000428,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+그외에도 또 있나요?,0,call,future_holdout,future_holdout_call_v1_000429,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+관리자에게 문의하시기 바랍니다 그래서 전화를 했는데 안 받아서 지금 다시 전화드린 거거든요. 혹시 어떻게 해야 되는지 알고 계시는지요?,0,call,future_holdout,future_holdout_call_v1_000430,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,고객질문(요청)
+저희가 내용 처리 후에 연락을 드릴 텐데요. 아마 빨라도 내일 되지 않을까 싶은데 괜찮으실까요?,0,call,future_holdout,future_holdout_call_v1_000431,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,약품/식품,상담사질문(요청)
+현재 코로나 떄문에 자국민이 아닌 여행객의 입국이 금지된 나라가 많습니다.,0,call,future_holdout,future_holdout_call_v1_000432,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+"제가 다시 한번 불러 드릴테니 확인 부탁 드립니다. 농협 ㅇㅇㅇㅇ ㅇㅇㅇㅇ ㅇㅇㅇㅇ ㅇㅇㅇㅇ, 맞지요?",0,call,future_holdout,future_holdout_call_v1_000433,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+고객님 금액은 육만 이천원입니다.,0,call,future_holdout,future_holdout_call_v1_000434,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+네?목욕탕에서도 쓰라구요?,0,call,future_holdout,future_holdout_call_v1_000435,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+고객님 저희 ㅇㅇㅇ 쇼핑은 맞교환 처리가 어렵습니다. 그래서 배송이 먼저 될 수도 있고 회수가 먼저 진행될 수 있습니다. 배송지 확인하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000436,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+요청하신 상품 캐나다산 ㅇㅇㅇ ㅇㅇ 랍스타 십일만 팔천원 일시불 승인 도움드렸습니다. 다음에 편리한 결제를 위해 카드 정보 등록해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000437,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"네, 그렇습니다. 고객님께서 취소해 주신 사이즈가 삼십 사이즈잖아요.",0,call,future_holdout,future_holdout_call_v1_000438,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,상담사질문(요청)
+거기로 보내 달라고 그렇게 처음부터 그렇게 했는데 왜 거기로 가는 가 이해가 안 돼 가지고요.,0,call,future_holdout,future_holdout_call_v1_000439,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,고객질문(요청)
+네 점수 감시만 있으시면 됩니다. 전수 감시만 승인 처리해드려도 괜찮을까요?,0,call,future_holdout,future_holdout_call_v1_000440,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+정보 확인 후 도움 드리겠습니다. 성함과 핸드폰 번호 말씀해주시겠습니까?,0,call,future_holdout,future_holdout_call_v1_000441,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"네. 계약일 이후 1개월이 지난 후부터, 월납은 보험료 납입경과기간 2년 이후부터 가능합니다.",0,call,future_holdout,future_holdout_call_v1_000442,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+어 지금 불러드리면 되나요?,0,call,future_holdout,future_holdout_call_v1_000443,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+네. 현장에서 가까운 정비공장까지 견인하는 기본요금을 인정해 드립니다.,0,call,future_holdout,future_holdout_call_v1_000444,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,상담사답변
+네. 보험계약대출 서비스를 이용하더라도 기존 보험계약에 따른 혜택은 그대로 유지가 가능하다는 점입니다.,0,call,future_holdout,future_holdout_call_v1_000445,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+ㅇㅇㅇ아파트ㅇㅇㅇ호 이 맞습니까?,0,call,future_holdout,future_holdout_call_v1_000446,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+고객님께서 아이보리 색상을 선택해 주셨는데요.,0,call,future_holdout,future_holdout_call_v1_000447,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+예 네 카드 번호 끝 네 자리는요?,0,call,future_holdout,future_holdout_call_v1_000448,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+카드 승인 센터로 연결해 드리겠습니다,0,call,future_holdout,future_holdout_call_v1_000449,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+감사합니다. 현재 방송 중인 완도 활전복 특대 이십미 육만 팔천구백원 주문해 드릴까요?,0,call,future_holdout,future_holdout_call_v1_000450,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+직접가야 한단 말씀이시네요?,0,call,future_holdout,future_holdout_call_v1_000451,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사질문(요청)
+이 제품 말고 다른 제품 구입하고 싶어요. 다른 제품으로 돈 더 주고 바꾸고 싶은데.,0,call,future_holdout,future_holdout_call_v1_000452,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,AS,고객질문(요청)
+통장에 수수료 우대금액이 표시되던데 그게 뭔가요?,0,call,future_holdout,future_holdout_call_v1_000453,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",고객질문(요청)
+"환자 감시, 전수 감시 유저만 있으시면 됩니다.",0,call,future_holdout,future_holdout_call_v1_000454,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사질문(요청)
+수정하면 창이 닫힌다는 말씀이신가요?,0,call,future_holdout,future_holdout_call_v1_000455,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,상담사질문(요청)
+"네, 소중한 정보 확인 감사합니다. 구월 십삼일 주문하신 카드 금액은 육만 사천원 결제 내용 확인되는데 맞습니까?",0,call,future_holdout,future_holdout_call_v1_000456,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+무이자 오개월 할부로 해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000457,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+"예, 시군구는 구리시에 거주하고 있습니다.",0,call,future_holdout,future_holdout_call_v1_000458,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객답변
+아 그러십니까? 고객님의 정보를 확인한 후 주문 도와드리도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000459,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,주문,상담사질문(요청)
+"시스템에 들어갈려고 했는데 어제, 접속을 할 수 없어요.왜그렇죠?",0,call,future_holdout,future_holdout_call_v1_000460,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+씨형 간염 환자 신고하려 하는데 환자 감시 신청이 안돼서 연락 드렸습니다.,0,call,future_holdout,future_holdout_call_v1_000461,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+예 근데 이것도 반품하려고 했는데 기사님이 하얀색만 수거해 가시더라구요.,0,call,future_holdout,future_holdout_call_v1_000462,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,반품,고객답변
+"네, 그럼 해주시면 감사하구요.",0,call,future_holdout,future_holdout_call_v1_000463,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객답변
+네 무통장 입금 하실 은행은 어느 은행으로 해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000464,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,상담사질문(요청)
+정확하게는 자세히 상담받으셔야 하지만 최대 1년안에 상환하시면 됩니다.,0,call,future_holdout,future_holdout_call_v1_000465,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+해당 은행의 ATM기에서 통장을 넣고 예금조회를 하시면 됩니다.,0,call,future_holdout,future_holdout_call_v1_000466,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사답변
+"사회적 거리두기 단계별로 조정 될 수 있고, 지자체별로 조정 할 수 있어요",0,call,future_holdout,future_holdout_call_v1_000467,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,상담사답변
+개봉하시고 사용하신 부분에 대해서 반품이 가능한지 확인하고 평일 기준 하루에서 이틀 정도 시간 양해주시면 확인하고 연락 드리도록 하겠습니다.,0,call,future_holdout,future_holdout_call_v1_000468,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+아 행정 서명 인증서요? 개인 인증서는 안되고요?,0,call,future_holdout,future_holdout_call_v1_000469,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객질문(요청)
+여기는 ㅇㅇㅇㅇ내과의원이라고 하는데요.,0,call,future_holdout,future_holdout_call_v1_000470,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+본인 확인 과정을 한번더 진행하겠습니다. 성함이 어떻게 되시나요?,0,call,future_holdout,future_holdout_call_v1_000471,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사질문(요청)
+저축은 기본이고 아껴스면서 연체가 발생하지 않도록 관리하는 것이 중요합니다.,0,call,future_holdout,future_holdout_call_v1_000472,external_callcenter_candidates_noevaloverlap,v1,금융/보험,"이체, 출금, 대출서비스",상담사답변
+완전히 밀착시켜야 되는거지요?,0,call,future_holdout,future_holdout_call_v1_000473,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+어 죄송한데 잘 안 들려서 조금만 크게 말씀해주시겠어요?,0,call,future_holdout,future_holdout_call_v1_000474,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객질문(요청)
+그런데 저장이 없어요.,0,call,future_holdout,future_holdout_call_v1_000475,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객답변
+어디에서 하는 건가요?,0,call,future_holdout,future_holdout_call_v1_000476,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,상담사질문(요청)
+일단 네 알겠습니다. 감사합니다.,0,call,future_holdout,future_holdout_call_v1_000477,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,고객답변
+아 네 안녕하세요. 제가 ㅇㅇㅇㅇ시스템에서 표본감시 감염병 중에 의료 관련 감염병 수정을 조금 하려고 하거든요. 근데 수정이 안 돼 가지고 전화를 드렸어요.,0,call,future_holdout,future_holdout_call_v1_000478,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+그 지금 그 행주 살라고요.,0,call,future_holdout,future_holdout_call_v1_000479,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+이게 내가 주문 전화하는 번호거든요? 근데 전화를 못 받고 있는 걸로 등록을 해놨냐고 물어 보더라고요.,0,call,future_holdout,future_holdout_call_v1_000480,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객질문(요청)
+오~ 담배와 술을 하지 않아도 보험료가 할인되는군요?,0,call,future_holdout,future_holdout_call_v1_000481,external_callcenter_candidates_noevaloverlap,v1,금융/보험,사고 및 보상 문의,고객질문(요청)
+정기예금 금리가 몇프로 인가요?,0,call,future_holdout,future_holdout_call_v1_000482,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,고객질문(요청)
+선생님 정정요청 키를 눌렀더니?,0,call,future_holdout,future_holdout_call_v1_000483,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,건강/질병,고객질문(요청)
+네. 국가에서 지급보장 합니다.,0,call,future_holdout,future_holdout_call_v1_000484,external_callcenter_candidates_noevaloverlap,v1,금융/보험,상품 가입 및 해지,상담사답변
+근데 상품 지금 주문하면 이번 주에는 배송이 되나요?,0,call,future_holdout,future_holdout_call_v1_000485,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,결제,고객질문(요청)
+그레이 이백사십오. 고객님 배송지 주소 전북 전주시 ㅇㅇ구 이하 주소 확인 부탁드립니다.,0,call,future_holdout,future_holdout_call_v1_000486,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+"ㅇㅇㅇ님이 ㅇㅇ년 ㅇㅇ월 ㅇㅇ일이고, ㅇㅇ ㅇㅇ 보건소로 저장되어 있나요?",0,call,future_holdout,future_holdout_call_v1_000487,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+고객님 이용에?불편 드려?죄송합니다. 아까?말씀드린 대로?만능 빗자루?브러시가?두개로 확인됩니다.,0,call,future_holdout,future_holdout_call_v1_000488,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+네 인천시 동구 ㅇㅇㅇ ㅇㅇㅇㅇ빌리지 ㅇㅇㅇ동 ㅇㅇㅇ호입니다.,0,call,future_holdout,future_holdout_call_v1_000489,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객답변
+ㅇ남 ㅇㅇ시 ㅇㅇㅇ ㅇ ㅇㅇㅇㅇ,0,call,future_holdout,future_holdout_call_v1_000490,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,고객답변
+엑스라지 하시면 되겠습니다. 백십오로 교환 해드릴까요?,0,call,future_holdout,future_holdout_call_v1_000491,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+네. 저희쪽에서 연결이 안되세요.,0,call,future_holdout,future_holdout_call_v1_000492,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,온라인신고,상담사답변
+"네, 일시불로 십일만 사천원 결제하시는 거 맞습니까?",0,call,future_holdout,future_holdout_call_v1_000493,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,상담사질문(요청)
+상품 배송 받으실 주소 확인 부탁 드립니다.,0,call,future_holdout,future_holdout_call_v1_000494,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)
+근데 딸 주소가 거기 등록은 돼있는데 그 전에 집 주소더라구요.,0,call,future_holdout,future_holdout_call_v1_000495,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,배송,고객답변
+소중한 정보 확인 감사드립니다. 아놀드파마 여성 피케이 카라 티셔츠 사종 주문 확인되셨구요. 어떤 사이즈로 교환 원하십니까?,0,call,future_holdout,future_holdout_call_v1_000496,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,교환,상담사질문(요청)
+다운방법 설명 부탁드려요.,0,call,future_holdout,future_holdout_call_v1_000497,external_callcenter_candidates_noevaloverlap,v1,금융/보험,잔고 및 거래내역,고객질문(요청)
+그러면 이거는 지금 보건소에서 시 도 보고를 해야 되는데 보건소에서 시 도 보고를 안 하고 가지고 있다는 이야기예요?,0,call,future_holdout,future_holdout_call_v1_000498,external_callcenter_candidates_noevaloverlap,v1,질병관리본부,증상/징후,고객질문(요청)
+네. 서울 마포에서 가능하다고 합니다.,0,call,future_holdout,future_holdout_call_v1_000499,external_callcenter_candidates_noevaloverlap,v1,K쇼핑,업무처리,상담사질문(요청)

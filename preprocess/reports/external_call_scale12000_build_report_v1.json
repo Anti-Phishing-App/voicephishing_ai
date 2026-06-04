@@ -1,0 +1,45 @@
+{
+  "target_rows": 12000,
+  "reference_file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r5_ext_v1_aug.csv",
+  "reference_stats": {
+    "rows": 7826,
+    "label_0": 6855,
+    "label_1": 971,
+    "normal_to_phish": 7.059732234809474,
+    "aug_true": 320,
+    "aug_ratio": 0.04088934321492461
+  },
+  "target_counts": {
+    "label_0": 10511,
+    "label_1": 1489,
+    "aug_true": 491
+  },
+  "outputs": {
+    "scale12000_noaug": {
+      "file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r5_ext_v1_scale12000_noaug.csv",
+      "rows": 12000,
+      "label_0": 10511,
+      "label_1": 1489,
+      "normal_to_phish": 7.059100067159167,
+      "aug_true": 0,
+      "aug_ratio": 0.0
+    },
+    "scale12000_aug": {
+      "file": "C:\\Users\\sally\\5_1\\인공지능\\guppy_model_test\\csv\\train_phone_v3_grouped_imbalance_r5_ext_v1_scale12000_aug.csv",
+      "rows": 12000,
+      "label_0": 10511,
+      "label_1": 1489,
+      "normal_to_phish": 7.059100067159167,
+      "aug_true": 491,
+      "aug_ratio": 0.040916666666666664
+    }
+  },
+  "baseline_v1_aug": {
+    "rows": 7826,
+    "label_0": 6855,
+    "label_1": 971,
+    "normal_to_phish": 7.059732234809474,
+    "aug_true": 320,
+    "aug_ratio": 0.04088934321492461
+  }
+}
